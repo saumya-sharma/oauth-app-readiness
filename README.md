@@ -4,9 +4,12 @@ A small web app that tells a developer building an AI agent how hard it will be 
 
 Built for the Composio APM (Integrations) take-home.
 
+**Live demo:** https://oauth-app-readiness.vercel.app
+**Source:** https://github.com/saumya-sharma/oauth-app-readiness
+
 ## Run it
 
-Needs Node 18 or later. There are no npm dependencies.
+Needs Node 18 or later. There are no required npm dependencies (`@vercel/blob` is optional and used only on Vercel).
 
 ```bash
 cd app
@@ -34,6 +37,17 @@ Pages:
 | `/catalogue` | All 351 OAuth toolkits in Composio's catalogue, with managed status and a Generate link |
 | `/verification` | What we checked, learned, corrected and could not verify |
 | `/about` | How it works and limits |
+
+## Deployment
+
+The app is deployed on Vercel as a single Node function (`api/index.js` wraps `server.js`; `vercel.json` rewrites every path to it and sets `maxDuration` to 300 seconds so a live research run can finish). Locally, `node server.js` still works with no Vercel tooling.
+
+- Library guides and the guides in `data/generated` ship with the deployment and are read-only.
+- New guides are written to `/tmp` on the function instance and, when a Vercel Blob store is connected (`BLOB_READ_WRITE_TOKEN`), also to Blob so the share link keeps working on any instance. Without Blob, `/tmp` is per instance and is cleared when the instance is recycled, so a new guide's link can stop working.
+- The progress stream (`/api/generate`) uses server-sent events, which Node functions support. `/api/generate-sync` is a plain fallback.
+- Set `GROQ_API_KEY` as a Vercel environment variable to get model-written guides. Without it, guides are built extractively from the statements found and say so.
+- `PUBLIC_URL` can be set to force the base URL used in share links; otherwise it is taken from the request.
+- The hosted demo currently has no model key set, so live guides there are extractive. Library guides are unaffected.
 
 ## The problem as I understood it
 
@@ -110,7 +124,7 @@ What we could not verify:
 - Generated guides can still be wrong. The checks make errors visible as uncertain; read the cited page before relying on a claim.
 - JavaScript-rendered docs give the agent less to read.
 - The Groq free tier has low per-minute limits. Two live runs within a minute may fall back to the smaller model or to extractive mode, and the guide says which.
-- Generated guides are JSON files on the server. No accounts, edits, versions or scheduled re-checks. On hosts with ephemeral disks, generated guides disappear on restart (library guides do not).
+- Generated guides are JSON files on the server. No accounts, edits, versions or scheduled re-checks. On hosts with ephemeral disks and no Blob store, generated guides disappear on restart (library guides do not).
 - Difficulty in generated guides is a model judgement, shown next to a rough keyword-signal rating.
 
 ## What I would do next

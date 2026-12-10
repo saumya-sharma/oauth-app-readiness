@@ -41,7 +41,7 @@ function libraryHit(q) {
   return library().find(g => [g.slug, g.name, g.composio?.slug, g.website].filter(Boolean).some(x => slugify(x).replace(/-/g, '') === k || slugify(x).replace(/-/g, '').startsWith(k) && k.length >= 4));
 }
 
-const baseUrl = req => process.env.PUBLIC_URL || `http://${req.headers.host}`;
+const baseUrl = req => process.env.PUBLIC_URL || `${(req.headers['x-forwarded-proto'] || 'http').split(',')[0]}://${req.headers['x-forwarded-host'] || req.headers.host}`;
 const send = (res, code, body, type = 'text/html; charset=utf-8', extra = {}) => { res.writeHead(code, { 'Content-Type': type, 'Cache-Control': 'no-store', ...extra }); res.end(body); };
 
 const running = new Map(); // slug -> promise
