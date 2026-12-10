@@ -1,0 +1,245 @@
+{
+  "slug": "x-twitter",
+  "name": "X (Twitter)",
+  "website": "https://x.com",
+  "category": "Social media",
+  "kind": "library",
+  "mode": "curated",
+  "checked_on": "2026-12-09",
+  "composio": {
+    "slug": "TWITTER",
+    "managed": false,
+    "auth": [
+      "OAUTH2"
+    ],
+    "url": "https://docs.composio.dev/toolkits/twitter"
+  },
+  "summary": "No review queue, but nothing is free to use at scale: the X API is pay-per-use with credits bought upfront. Composio removed its managed X app in February 2026, so every developer now needs their own X app and billing.",
+  "difficulty": {
+    "level": 3,
+    "label": "Moderate (cost, not review)",
+    "reason": "The app setup is self-serve. The blocker is billing: OAuth scopes don't give API access or credits."
+  },
+  "time": {
+    "hands_on": "30 to 60 minutes including buying credits",
+    "approval_wait": "No review step was described in the pages we read.",
+    "total": "Same day, once you are willing to pay",
+    "ev": {
+      "t": "uncertain",
+      "note": "We could not open the X Developer Console without an account, so the sign-up steps and any account checks are not verified."
+    }
+  },
+  "decide_first": [
+    {
+      "text": "You have to bring your own X app. Composio's managed credentials for X were removed in February 2026.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "As of February 2026, Composio managed credentials for the Twitter toolkit have been removed."
+      }
+    },
+    {
+      "text": "Budget for usage. X charges per resource read and per write request, from prepaid credits. Current rates are only shown in the Developer Console.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "x1"
+        ],
+        "q": "All prices are per resource fetched (reads) or per request (writes/actions)."
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": "Create the app in the X Developer Console",
+      "detail": "Apps, Create App, choose a project and environment.",
+      "who": "you",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "open Apps, and click Create App."
+      }
+    },
+    {
+      "title": "Set user authentication settings",
+      "detail": "Choose permissions and set Type of App to Web App, Automated App or Bot (a confidential client).",
+      "who": "agent",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "For Type of App, select Web App, Automated App or Bot."
+      }
+    },
+    {
+      "title": "Add the callback URL and website",
+      "detail": "Must exactly match your redirect URI.",
+      "who": "agent",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "It must exactly match the oauth_redirect_uri field in your Composio auth config."
+      }
+    },
+    {
+      "title": "Copy OAuth 2.0 keys, not the API key",
+      "detail": "Use the OAuth 2.0 Client ID and Secret. Composio also wants the app-only Bearer Token for some actions.",
+      "who": "you",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "The API Key and API Key Secret shown when you create the app are not the OAuth 2.0 Client ID and Client Secret."
+      }
+    },
+    {
+      "title": "Buy credits",
+      "detail": "Purchase credits in the Developer Console before calling the API.",
+      "who": "you",
+      "ev": {
+        "t": "source",
+        "s": [
+          "x1"
+        ],
+        "q": "Purchase credits upfront in the Developer Console."
+      }
+    },
+    {
+      "title": "Request offline.access",
+      "detail": "Without it, tokens last two hours and there is no refresh token.",
+      "who": "agent",
+      "ev": {
+        "t": "source",
+        "s": [
+          "x2"
+        ],
+        "q": "By default, the access token you create through the Authorization Code Flow with PKCE will only stay valid for two hours unless you’ve used the offline.access scope."
+      }
+    }
+  ],
+  "requirements": [
+    {
+      "text": "An X account with developer access, and a payment card for credits.",
+      "ev": {
+        "t": "tested",
+        "s": [
+          "t1"
+        ],
+        "note": "developer.x.com/en/portal/dashboard redirects to x.com/login without a session."
+      }
+    },
+    {
+      "text": "OAuth 2.0 Authorisation Code with PKCE.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "x2"
+        ],
+        "q": "We support authorization code with PKCE and refresh token as grant types for user authorization."
+      }
+    }
+  ],
+  "gotchas": [
+    {
+      "text": "The authorisation code must be exchanged within 30 seconds.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "x2"
+        ],
+        "q": "You will have to exchange it with an access token within 30 seconds, or the auth_code will expire."
+      }
+    },
+    {
+      "text": "Usage cap or credit errors are billing problems, not OAuth problems.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "OAuth scopes don't grant API access or usage credits."
+      }
+    },
+    {
+      "text": "Many older guides talk about Free, Basic and Pro subscription tiers. X's current pricing page describes pay-per-use credits with no subscriptions, plus Enterprise for higher volume.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "x1"
+        ],
+        "q": [
+          "The X API uses pay-per-usage pricing.",
+          "pay only for what you use."
+        ]
+      }
+    }
+  ],
+  "agent_can": [
+    "Fill in the app settings and choose the minimal scopes.",
+    "Estimate monthly credit use from your agent's expected reads and writes once you read the current rates from your console.",
+    "Detect credit or usage-cap errors and explain them."
+  ],
+  "you_must": [
+    "Create the X developer account and app.",
+    "Add a payment method and buy credits.",
+    "Keep the client secret and bearer token private."
+  ],
+  "blockers": [
+    {
+      "blocker": "Invalid client error on connect",
+      "fix": "You used the API Key and Secret. Use the OAuth 2.0 Client ID and Secret from a Web App, Automated App or Bot app.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "use the OAuth 2.0 Client ID and Client Secret from a Web App, Automated App or Bot app, not the API Key and Secret."
+      }
+    }
+  ],
+  "checklist": [
+    "Create the X app",
+    "Pick Web App, Automated App or Bot",
+    "Add the exact callback URL",
+    "Copy OAuth 2.0 keys and bearer token",
+    "Request offline.access",
+    "Buy credits and set a spending alert"
+  ],
+  "sources": [
+    {
+      "id": "c1",
+      "url": "https://docs.composio.dev/toolkits/twitter.md",
+      "title": "Composio: Twitter toolkit, custom OAuth setup"
+    },
+    {
+      "id": "x1",
+      "url": "https://docs.x.com/x-api/getting-started/pricing",
+      "title": "X: Pay-per-usage pricing and credits"
+    },
+    {
+      "id": "x2",
+      "url": "https://docs.x.com/fundamentals/authentication/oauth-2-0/authorization-code",
+      "title": "X: OAuth 2.0 Authorization Code Flow with PKCE"
+    }
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "what": "Opened developer.x.com/en/portal/dashboard with no session",
+      "result": "Redirected to x.com/login"
+    },
+    {
+      "id": "t2",
+      "what": "Fetched https://x.com/.well-known/openid-configuration",
+      "result": "HTTP 200 but not a JSON discovery document"
+    }
+  ]
+}

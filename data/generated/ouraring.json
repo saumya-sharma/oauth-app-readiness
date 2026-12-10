@@ -1,0 +1,427 @@
+{
+ "slug": "ouraring",
+ "name": "Ouraring",
+ "website": "https://ouraring.com",
+ "kind": "generated",
+ "query": "ouraring.com",
+ "generated_at": "2026-12-09T05:25:33.762Z",
+ "composio": null,
+ "signals": {
+  "scopes": [
+   "S1"
+  ],
+  "tokens": [
+   "S1"
+  ],
+  "redirect": [
+   "S1"
+  ],
+  "admin": [
+   "S1"
+  ],
+  "register": [
+   "S1",
+   "S2"
+  ],
+  "review": [
+   "S2"
+  ]
+ },
+ "heuristic": {
+  "level": 2,
+  "why": [
+   "review, verification or marketplace language found"
+  ],
+  "note": "Keyword signals only. A statement about review may describe an optional step."
+ },
+ "tests": [
+  {
+   "id": "T1",
+   "what": "Fetched https://api.ouraring.com/.well-known/oauth-authorization-server",
+   "result": "discovery document found. Authorisation endpoint https://api.ouraring.com/v2/oauth/authorize; token endpoint https://api.ouraring.com/v2/oauth/token; PKCE methods S256, plain; 11 scopes listed",
+   "ok": true,
+   "kind": "discovery",
+   "url": "https://api.ouraring.com/.well-known/oauth-authorization-server"
+  },
+  {
+   "id": "T2",
+   "what": "Opened https://cloud.ouraring.com/oauth/applications with no session",
+   "result": "redirected to sign-in (https://cloud.ouraring.com/user/sign-in?next=%2Foauth%2Fapplications)",
+   "ok": true,
+   "kind": "console",
+   "url": "https://cloud.ouraring.com/oauth/applications"
+  },
+  {
+   "id": "T3",
+   "what": "Opened https://cloud.ouraring.com/personal-access-tokens with no session",
+   "result": "redirected to sign-in (https://cloud.ouraring.com/user/sign-in?next=%2Fpersonal-access-tokens)",
+   "ok": true,
+   "kind": "console",
+   "url": "https://cloud.ouraring.com/personal-access-tokens"
+  }
+ ],
+ "log": [
+  {
+   "t": 0,
+   "msg": "Input read as a website: https://ouraring.com"
+  },
+  {
+   "t": 0,
+   "msg": "Not in Composio's OAuth toolkit catalogue (351 OAuth toolkits checked). Continuing with the provider's own docs."
+  },
+  {
+   "t": 0,
+   "msg": "Provider website: https://ouraring.com (via given)."
+  },
+  {
+   "t": 0,
+   "msg": "Probing OAuth and OpenID discovery documents on likely auth hosts."
+  },
+  {
+   "t": 1439,
+   "msg": "Test T1: Fetched https://api.ouraring.com/.well-known/oauth-authorization-server: discovery document found. Authorisation endpoint https://api.ouraring.com/v2/oauth/authorize; token endpoint https://api.ouraring.com/v2/oauth/token; PKCE methods S256, plain; 11 scopes listed"
+  },
+  {
+   "t": 1439,
+   "msg": "Looking for developer documentation on 13 candidate locations."
+  },
+  {
+   "t": 4919,
+   "msg": "Developer pages found: https://cloud.ouraring.com/docs"
+  },
+  {
+   "t": 5485,
+   "msg": "Reading the 4 most relevant doc pages."
+  },
+  {
+   "t": 7809,
+   "msg": "Test T2: Opened https://cloud.ouraring.com/oauth/applications with no session: redirected to sign-in (https://cloud.ouraring.com/user/sign-in?next=%2Foauth%2Fapplications)"
+  },
+  {
+   "t": 7809,
+   "msg": "Read https://cloud.ouraring.com/docs/authentication (HTTP 200)."
+  },
+  {
+   "t": 7809,
+   "msg": "Test T3: Opened https://cloud.ouraring.com/personal-access-tokens with no session: redirected to sign-in (https://cloud.ouraring.com/user/sign-in?next=%2Fpersonal-access-tokens)"
+  },
+  {
+   "t": 7809,
+   "msg": "Read https://cloud.ouraring.com/docs (HTTP 200)."
+  },
+  {
+   "t": 7810,
+   "msg": "Extracted 19 OAuth-related statements from 2 sources."
+  },
+  {
+   "t": 7811,
+   "msg": "Writing the guide with a language model (groq, openai/gpt-oss-120b). Only the excerpts above are given to it."
+  },
+  {
+   "t": 12437,
+   "msg": "Context check by a second model pass: 13 claims read against the text around their quotes, 0 downgraded, 0 flagged as partly supported."
+  },
+  {
+   "t": 12437,
+   "msg": "Checked quotes: 16 found on the cited pages, 0 downgraded to uncertain."
+  }
+ ],
+ "summary": "Oura offers a standard OAuth2 flow with authorisation and token endpoints and supports PKCE. You must first register an application to obtain client credentials, then configure the flow and handle redirects. Production use requires a review before the app can be released to other users.",
+ "difficulty": {
+  "level": 3,
+  "label": "moderate",
+  "reason": "Standard OAuth2 setup but requires application registration and a review before public use."
+ },
+ "time": {
+  "hands_on": "2 to 4 hours",
+  "approval_wait": "unknown",
+  "total": "2 to 4 hours plus review time",
+  "ev": {
+   "t": "source",
+   "s": [
+    "S2"
+   ],
+   "q": "If you want to release your application to a wider audience, your application needs to be approved.",
+   "verified": true
+  }
+ },
+ "decide_first": [
+  {
+   "text": "Register a new Oura OAuth2 application to obtain client ID and secret.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "Create an API application ... you'll need to register a new OAuth2 application under API Applications.",
+    "verified": true
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Sign in to Oura Cloud",
+   "detail": "Visit https://cloud.ouraring.com and sign in with your Oura account.",
+   "who": "you",
+   "ev": {
+    "t": "tested",
+    "s": [
+     "T2"
+    ],
+    "note": "Redirected to sign-in page when opening the applications URL without a session."
+   }
+  },
+  {
+   "title": "Create an OAuth application",
+   "detail": "In the Oura Cloud dashboard go to API Applications, click ‘Create’, fill name and redirect URI, and save to receive client ID and secret.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "Create an API application ... you'll need to register a new OAuth2 application under API Applications.",
+    "verified": true
+   }
+  },
+  {
+   "title": "Configure OAuth endpoints",
+   "detail": "Set authorisation URL to https://cloud.ouraring.com/oauth/authorize and token URL to https://api.ouraring.com/oauth/token in your library.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Authorize: https://cloud.ouraring.com/oauth/authorize Access Token URL: https://api.ouraring.com/oauth/token",
+    "verified": true
+   }
+  },
+  {
+   "title": "Implement PKCE",
+   "detail": "Generate a code verifier and a S256 code challenge; include code_challenge and code_challenge_method=S256 in the authorisation request.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "code_challenge Recommended PKCE code challenge.",
+    "verified": true
+   }
+  },
+  {
+   "title": "Test the flow locally",
+   "detail": "Use the discovery document (https://api.ouraring.com/.well-known/oauth-authorization-server) to confirm endpoints and scopes, then perform an authorisation request and exchange the code for a token.",
+   "who": "you",
+   "ev": {
+    "t": "tested",
+    "s": [
+     "T1"
+    ],
+    "note": "Discovery document found with authorisation and token endpoints and PKCE methods listed."
+   }
+  },
+  {
+   "title": "Submit application for review",
+   "detail": "When development is complete, use the application’s page in Oura Cloud to request a review so the app can be used by other users.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "If you want to release your application to a wider audience, your application needs to be approved.",
+    "verified": true
+   }
+  },
+  {
+   "title": "Handle token refresh",
+   "detail": "Store the refresh token returned with the access token and call POST /oauth/token with grant_type=refresh_token to obtain new access tokens.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Get New Access Token Using The Refresh Token POST /oauth/token Parameter Required?",
+    "verified": true
+   }
+  }
+ ],
+ "requirements": [
+  {
+   "text": "Oura developer account with access to the Cloud dashboard.",
+   "ev": {
+    "t": "tested",
+    "s": [
+     "T2"
+    ],
+    "note": "Redirected to sign-in page, indicating a login is required."
+   }
+  },
+  {
+   "text": "Registered OAuth application (client ID and secret).",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "A registered OAuth application is assigned a unique Client ID and Client Secret.",
+    "verified": true
+   }
+  },
+  {
+   "text": "Redirect URI that matches the one registered in the Oura app.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Oura Redirects Back To Your Site When the user grants access to your application, Oura will redirect them to your redirect URL.",
+    "verified": true
+   }
+  },
+  {
+   "text": "PKCE support in your OAuth library (S256 or plain).",
+   "ev": {
+    "t": "tested",
+    "s": [
+     "T1"
+    ],
+    "note": "PKCE methods S256, plain listed in discovery document."
+   }
+  }
+ ],
+ "gotchas": [
+  {
+   "text": "Application must be approved before it can be used by users other than the developer.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "If you want to release your application to a wider audience, your application needs to be approved.",
+    "verified": true
+   }
+  },
+  {
+   "text": "The authorisation endpoint differs from the token endpoint (cloud vs api subdomain).",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Authorize: https://cloud.ouraring.com/oauth/authorize Access Token URL: https://api.ouraring.com/oauth/token",
+    "verified": true
+   }
+  },
+  {
+   "text": "Personal access tokens are deprecated; use OAuth2 instead.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Personal Access Tokens [Deprecated]",
+    "verified": true
+   }
+  },
+  {
+   "text": "If the user denies consent, Oura redirects with error=access_denied.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "If the user denies the request for authorization, the redirect will be to the same redirect URI, but with the parameter error=access_denied",
+    "verified": true
+   }
+  },
+  {
+   "text": "Access tokens expire (expires_in provided); you must implement refresh logic.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "expires_in Number of seconds that the access token is valid for",
+    "verified": true
+   }
+  }
+ ],
+ "agent_can": [],
+ "you_must": [
+  "Sign in to Oura Cloud",
+  "Create an OAuth application",
+  "Configure OAuth endpoints",
+  "Implement PKCE",
+  "Test the flow locally",
+  "Submit application for review",
+  "Handle token refresh"
+ ],
+ "blockers": [
+  {
+   "blocker": "No approved application, users cannot authorise until review is passed.",
+   "fix": "Submit the app for review via the Oura Cloud dashboard and wait for approval.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "your application needs to be approved",
+    "verified": true
+   }
+  },
+  {
+   "blocker": "Missing client credentials if you have not created an app.",
+   "fix": "Create a new API application in Oura Cloud to obtain client ID and secret.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "A registered OAuth application is assigned a unique Client ID and Client Secret",
+    "verified": true
+   }
+  }
+ ],
+ "checklist": [
+  "Sign in to Oura Cloud",
+  "Create an OAuth application",
+  "Configure OAuth endpoints",
+  "Implement PKCE",
+  "Test the flow locally",
+  "Submit application for review",
+  "Handle token refresh"
+ ],
+ "model": "openai/gpt-oss-120b",
+ "mode": "llm",
+ "verification_context": {
+  "checked": 13,
+  "downgraded": 0,
+  "partial": 0,
+  "model": "openai/gpt-oss-20b"
+ },
+ "verification": {
+  "quotes_verified": 16,
+  "downgraded": 0
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "url": "https://cloud.ouraring.com/docs/authentication",
+   "title": "Oura API",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S2",
+   "url": "https://cloud.ouraring.com/docs",
+   "title": "Oura API",
+   "status": 200,
+   "kind": "provider"
+  }
+ ],
+ "duration_ms": 12437
+}

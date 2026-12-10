@@ -1,0 +1,81 @@
+{
+  "slug": "meta-facebook",
+  "name": "Meta (Facebook Pages and Instagram)",
+  "website": "https://developers.facebook.com",
+  "category": "Social media",
+  "kind": "library",
+  "mode": "curated",
+  "checked_on": "2026-12-09",
+  "composio": { "slug": "FACEBOOK", "managed": true, "auth": ["OAUTH2"], "url": "https://docs.composio.dev/toolkits/facebook" },
+  "summary": "You can build and test the same day with people who have a role on your app. Letting anyone else connect needs App Review for each permission, and Advanced Access needs Business Verification of a real business. Meta does not publish review times in the pages we read, so plan for an unknown wait and possible rejections.",
+  "difficulty": { "level": 4, "label": "Hard", "reason": "Business Verification plus per-permission App Review in which Meta tests your app. Rejections are common enough that Meta documents submission limits." },
+  "time": {
+    "hands_on": "1 to 2 hours to create the app and test with role users. Further days to prepare screencasts and instructions for App Review.",
+    "approval_wait": "Unknown. Meta's App Review and Business Verification pages we read give no timeline.",
+    "total": "Same day for role users. Production timeline not published.",
+    "ev": { "t": "uncertain", "note": "We searched the App Review, Business Verification, Access Levels and App Modes pages and found no stated duration. Any number you see elsewhere is anecdotal." }
+  },
+  "decide_first": [
+    { "text": "If only you and your team (people with a role on the app) will connect, you need neither App Review nor Business Verification.", "ev": { "t": "source", "s": ["m1"], "q": "If your app will only be used by app users who have a role on the app itself, App Review is not required." } },
+    { "text": "Composio's managed Facebook app works for many cases, but some permissions are not approved on it yet, for example Instagram comment management. An owned Meta app is the unblock path for those.", "ev": { "t": "source", "s": ["c2"], "q": "an owned Meta app is the current unblock path for production usage." } },
+    { "text": "Facebook toolkits work with Pages, not personal profiles. Instagram needs a Business or Creator account.", "ev": { "t": "source", "s": ["c1", "c2"], "q": "Only supports Facebook Pages, not Facebook Personal accounts." } }
+  ],
+  "steps": [
+    { "title": "Register as a Meta developer and link a business portfolio", "detail": "Your app must be linked to a business portfolio.", "who": "you", "ev": { "t": "source", "s": ["c1"], "q": "Your app must be linked to a business portfolio." } },
+    { "title": "Create the app and choose use cases", "detail": "Create App, choose the use cases your workflow needs, select the business portfolio.", "who": "you", "ev": { "t": "source", "s": ["c1"], "q": "Enter the app details, select the use cases your workflow needs, and on the business step select your business portfolio." } },
+    { "title": "Copy App ID and App Secret, add the redirect URI", "detail": "App settings, Basic for credentials. Add your redirect URI to Valid OAuth Redirect URIs.", "who": "agent", "ev": { "t": "source", "s": ["c1"], "q": "In App settings > Basic, copy the App ID (client ID) and App Secret (client secret)." } },
+    { "title": "Build and test in Development mode", "detail": "Role users can grant any permission. Test posts are only visible to role users until you go Live.", "who": "you", "ev": { "t": "source", "s": ["m4"], "q": "All newly created apps start out in Development mode and should not be switched to Live mode until app development is complete." } },
+    { "title": "Complete Business Verification", "detail": "Connect the app to a business in App settings, Basic, Verification. A Business admin completes verification with documents in Business Manager.", "who": "you", "ev": { "t": "source", "s": ["m2"], "q": "Apps that request advanced access for permissions and apps that allow other Businesses to access their own data must be connected to a Business that has completed Business Verification." } },
+    { "title": "Submit App Review per permission", "detail": "Meta tests that you really use each permission. Give reviewers a working way into your app. Combine a use case's permissions into one submission.", "who": "agent", "ev": { "t": "source", "s": ["m1"], "q": "If we are unable to access your app to test it, your entire submission will be rejected." } },
+    { "title": "Switch to Live", "detail": "Only after review. Live apps can only request approved permissions.", "who": "you", "ev": { "t": "source", "s": ["m4"], "q": "You should only switch the app to Live mode after you have completed app development and have completed App Review." } }
+  ],
+  "requirements": [
+    { "text": "A business portfolio, and a Business admin who can complete Business Verification with company documents.", "ev": { "t": "source", "s": ["m2"], "q": "only someone with an Admin role in the Business will be able to complete the verification process." } },
+    { "text": "A test path for reviewers that exercises every permission you request.", "ev": { "t": "source", "s": ["m1"], "q": "If we are able to test your app but cannot test functionality that requires a specific permission or feature that you are requesting, you will not be approved for that permission or feature." } },
+    { "text": "Annual Data Use Checkup once you hold Advanced Access.", "ev": { "t": "source", "s": ["m3"], "q": "Apps that have Advanced Access for a permission or feature must complete Data Use Checkup, which is an annual process" } }
+  ],
+  "gotchas": [
+    { "text": "Submission limits: 3 submissions in progress at once, 15 per rolling 30 days per developer (30 per business portfolio).", "ev": { "t": "source", "s": ["m1"], "q": "Submissions in progress at one time | 3 | 3" } },
+    { "text": "Composio's default Facebook config asks for a long list of Page permissions, and Meta requires App Review before non-role users can grant most of them. Trim before you submit.", "ev": { "t": "source", "s": ["c1"], "q": "Meta requires App Review before people without a role on your app can grant most of these permissions." } },
+    { "text": "Meta's old Access Verification (Tech Provider) step is retired. Older guides still list it.", "ev": { "t": "source", "s": ["m5"], "q": "Access Verification is no longer required." } },
+    { "text": "Meta's developer docs at /docs/ URLs returned HTTP 400 to our plain HTTP fetcher. The same pages are available as Markdown under /documentation/...md via Meta's llms.txt, which is what the live agent uses.", "ev": { "t": "tested", "s": ["t2"], "note": "Observed on 9 Dec 2026." } }
+  ],
+  "agent_can": [
+    "Map the tools you need to the smallest permission set and the matching use case.",
+    "Draft the App Review notes, step-by-step reviewer instructions and screencast script per permission.",
+    "Check your privacy policy and data deletion instructions are linked before submission.",
+    "Track submission slots so you do not hit the 3 in-progress limit."
+  ],
+  "you_must": [
+    "Own a business portfolio and complete Business Verification as a Business admin.",
+    "Record screencasts in your real app and give reviewers access.",
+    "Respond to rejections and resubmit."
+  ],
+  "blockers": [
+    { "blocker": "App Review rejected because reviewers could not reach the feature", "fix": "Provide test credentials and exact steps to the screen that uses each permission, then resubmit only the rejected items.", "ev": { "t": "source", "s": ["m1"], "q": "If we are unable to access your app to test it, your entire submission will be rejected." } },
+    { "blocker": "Cannot submit App Review", "fix": "You may have hit the in-progress or 30-day limit. Wait for a decision or for the window to roll.", "ev": { "t": "source", "s": ["m1"], "q": "If you cannot submit an App Review request, you may have reached one of these limits." } }
+  ],
+  "checklist": [
+    "Confirm Page or Instagram Business account",
+    "Create the app with the right use cases",
+    "Add the redirect URI",
+    "Test with role users",
+    "Start Business Verification early",
+    "Prepare App Review per permission",
+    "Switch to Live after approval"
+  ],
+  "sources": [
+    { "id": "c1", "url": "https://docs.composio.dev/toolkits/facebook.md", "title": "Composio: Facebook toolkit, custom OAuth setup" },
+    { "id": "c2", "url": "https://docs.composio.dev/toolkits/instagram.md", "title": "Composio: Instagram toolkit FAQ" },
+    { "id": "m1", "url": "https://developers.facebook.com/documentation/resp-plat-initiatives/individual-processes/app-review.md", "title": "Meta: App Review" },
+    { "id": "m2", "url": "https://developers.facebook.com/documentation/development/release/business-verification.md", "title": "Meta: Business Verification" },
+    { "id": "m3", "url": "https://developers.facebook.com/documentation/development/graph-api/overview/access-levels.md", "title": "Meta: Access Levels" },
+    { "id": "m4", "url": "https://developers.facebook.com/documentation/development/build-and-test/app-modes.md", "title": "Meta: App Modes" },
+    { "id": "m5", "url": "https://developers.facebook.com/documentation/development/release/access-verification.md", "title": "Meta: Access Verification (retired)" }
+  ],
+  "tests": [
+    { "id": "t1", "what": "Opened https://developers.facebook.com/apps/ with no session", "result": "HTTP 200 page shell, sign-in handled in the browser, so not conclusive" },
+    { "id": "t2", "what": "Fetched Meta /docs/ pages with a plain HTTP client", "result": "HTTP 400. Markdown copies under /documentation/ returned 200" },
+    { "id": "t3", "what": "Fetched https://www.facebook.com/.well-known/openid-configuration/", "result": "Found. Authorisation endpoint https://facebook.com/dialog/oauth/" }
+  ]
+}

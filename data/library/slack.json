@@ -1,0 +1,284 @@
+{
+  "slug": "slack",
+  "name": "Slack",
+  "website": "https://slack.com",
+  "category": "Team chat",
+  "kind": "library",
+  "mode": "curated",
+  "checked_on": "2026-12-09",
+  "composio": {
+    "slug": "SLACK",
+    "managed": true,
+    "auth": [
+      "OAUTH2"
+    ],
+    "url": "https://docs.composio.dev/toolkits/slack"
+  },
+  "summary": "Two very different paths. An app for your own workspace, or unlisted distribution to a few pilot workspaces, is self-serve and takes under an hour. A commercial app that reads message history needs the Slack Marketplace, which means 10 active installs first and a review Slack says can take up to 10 business days plus up to 10 weeks.",
+  "difficulty": {
+    "level": 2,
+    "label": "Easy to set up, hard to scale",
+    "reason": "Setup is self-serve. Since May 2025, commercially distributed apps outside the Marketplace get very low limits on conversations.history and conversations.replies, which pushes serious agent products into Marketplace review."
+  },
+  "time": {
+    "hands_on": "30 to 60 minutes for an app in your own workspace",
+    "approval_wait": "None for unlisted distribution. Marketplace: up to 10 business days for the preliminary review, then up to 10 weeks for the functional review of a new submission.",
+    "total": "Same day for a pilot. Roughly 3 months or more for a Marketplace listing, after you already have 10 active workspaces.",
+    "ev": {
+      "t": "source",
+      "s": [
+        "sl2"
+      ],
+      "q": "Currently, the preliminary part of the review takes up to 10 business days to receive feedback, while the functional review takes up to 10 weeks for new submissions and 6 weeks for published apps resubmitting changes."
+    }
+  },
+  "decide_first": [
+    {
+      "text": "Composio's managed Slack app needs no setup. Use your own app for your branding, specific scopes, or when a customer workspace only allows Marketplace apps.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "Use your own Slack app when you want your own branding, specific scopes, or full control over the app, or when a workspace blocks apps that aren't in the Slack Marketplace."
+      }
+    },
+    {
+      "text": "Decide if your agent acts as the user (user token scopes, Composio's Slack toolkit) or as a bot (bot scopes, Composio's Slackbot toolkit). Some scopes such as search:read only exist as user scopes.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "some default scopes, such as search:read, exist only as user scopes."
+      }
+    },
+    {
+      "text": "Decide early whether you will read message history in customer workspaces. That is what the 2025 rate limit change targets.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "sl3"
+        ],
+        "q": "To help keep workspace data secure and prevent bulk data exfiltration by unvetted applications, these methods will have a new rate limit of 15 messages per request at one request per minute."
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": "Create the app from scratch",
+      "detail": "At api.slack.com/apps, Create New App, From scratch, pick a development workspace.",
+      "who": "you",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "Go to Slack API: Your Apps and click Create New App → From scratch."
+      }
+    },
+    {
+      "title": "Add the redirect URL",
+      "detail": "OAuth & Permissions, Redirect URLs. It must exactly match the redirect URI your integration sends.",
+      "who": "agent",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "It must exactly match the auth config's oauth_redirect_uri field."
+      }
+    },
+    {
+      "title": "Add user or bot token scopes",
+      "detail": "Every scope your integration requests must also be added to the Slack app, or users see scope errors.",
+      "who": "agent",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "Every scope the auth config requests must also be added to the Slack app, or users see scope errors."
+      }
+    },
+    {
+      "title": "Copy credentials",
+      "detail": "Basic Information, App Credentials: client ID, client secret, and the verification token if you use triggers.",
+      "who": "you",
+      "ev": {
+        "t": "source",
+        "s": [
+          "c1"
+        ],
+        "q": "Copy the Client ID, Client Secret, and, if you'll use Slack triggers, the Verification Token."
+      }
+    },
+    {
+      "title": "Turn on distribution for other workspaces",
+      "detail": "A new app installs only in its own workspace. Use Activate Public Distribution to let other workspaces install it (unlisted).",
+      "who": "you",
+      "ev": {
+        "t": "source",
+        "s": [
+          "sl1"
+        ],
+        "q": "By default, a newly built Slack app can only be installed in its associated workspace as mentioned above."
+      }
+    },
+    {
+      "title": "Plan the Marketplace submission if you sell to customers",
+      "detail": "Needs a production-ready app, 10 or more active workspaces, test credentials for reviewers and a video of install, OAuth flow and uninstall.",
+      "who": "you",
+      "ev": {
+        "t": "source",
+        "s": [
+          "sl2"
+        ],
+        "q": "Your app has been installed on 10 or more active workspaces and the service has been tested on those workspaces in accordance with the above bullet."
+      }
+    }
+  ],
+  "requirements": [
+    {
+      "text": "A Slack workspace where you can create apps.",
+      "ev": {
+        "t": "uncertain",
+        "note": "api.slack.com/apps returned the page shell to an anonymous request (HTTP 200), so we could not confirm from outside what a signed-out user sees. Creating an app needs a signed-in Slack account."
+      }
+    },
+    {
+      "text": "An HTTPS redirect URL.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "sl4"
+        ],
+        "q": "A Redirect URL must also use HTTPS."
+      }
+    },
+    {
+      "text": "For Marketplace: a video showing install, OAuth flow, set-up, use and uninstall.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "sl2"
+        ],
+        "q": "For a new submission, it should include a video showing the full installation and OAuth flow, set-up process, and end-to-end functionality, including uninstallation."
+      }
+    }
+  ],
+  "gotchas": [
+    {
+      "text": "Commercially distributed apps outside the Marketplace created after 29 May 2025 (and new installs of older ones) get 1 request per minute and at most 15 objects for conversations.history and conversations.replies. Internal apps are not affected.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "sl3"
+        ],
+        "q": "The new rate limits will be updated to allow 1 request per minute and will return a maximum of 15 objects per request."
+      }
+    },
+    {
+      "text": "Some workspaces only allow Marketplace apps, so an unlisted app may simply be blocked by a customer admin.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "sl1"
+        ],
+        "q": "Other workspaces may only allow the installation of apps officially listed in the Slack Marketplace."
+      }
+    },
+    {
+      "text": "Slack's OpenID discovery document describes Sign in with Slack, not the API install flow. Don't point a generic OAuth client at it and expect API tokens.",
+      "ev": {
+        "t": "tested",
+        "s": [
+          "t2",
+          "sl4"
+        ],
+        "note": "https://slack.com/.well-known/openid-configuration returns authorization_endpoint https://slack.com/openid/connect/authorize, while the API install flow in Slack's docs uses OAuth v2."
+      }
+    }
+  ],
+  "agent_can": [
+    "Produce the exact scope list from the tools your agent uses, split into user and bot scopes.",
+    "Fill in the redirect URL and check it against your integration config.",
+    "Draft the Marketplace listing text, scope justifications and test plan."
+  ],
+  "you_must": [
+    "Create the app in a workspace you control.",
+    "Activate public distribution.",
+    "Get 10 real workspaces using the app and record the review video before Marketplace submission."
+  ],
+  "blockers": [
+    {
+      "blocker": "Customer admin says only Marketplace apps are allowed",
+      "fix": "Use the managed app for that customer if acceptable, or start Marketplace review. There is no shortcut on the provider side.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "sl1"
+        ],
+        "q": "Other workspaces may only allow the installation of apps officially listed in the Slack Marketplace."
+      }
+    },
+    {
+      "blocker": "ratelimited errors on conversations.history for new installs",
+      "fix": "Expected for non-Marketplace commercial apps. Reduce history reads, look at the Real-time Search API, or submit to the Marketplace.",
+      "ev": {
+        "t": "source",
+        "s": [
+          "sl3"
+        ],
+        "q": "Apps already using the conversations.history and conversations.replies Web API methods will continue to function, but new installations may encounter additional rate limit errors unless they are approved for the Slack Marketplace."
+      }
+    }
+  ],
+  "checklist": [
+    "Choose user token or bot token",
+    "Create the app and add the redirect URL",
+    "Add every scope you request",
+    "Activate public distribution for pilots",
+    "Check whether you read message history at scale",
+    "If yes, plan Marketplace: 10 installs, video, test account"
+  ],
+  "sources": [
+    {
+      "id": "c1",
+      "url": "https://docs.composio.dev/toolkits/slack.md",
+      "title": "Composio: Slack toolkit, custom OAuth setup"
+    },
+    {
+      "id": "sl1",
+      "url": "https://docs.slack.dev/distribution/",
+      "title": "Slack: App lifecycle and distribution"
+    },
+    {
+      "id": "sl2",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide",
+      "title": "Slack: Marketplace review guide"
+    },
+    {
+      "id": "sl3",
+      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
+      "title": "Slack changelog: Rate limit changes for non-Marketplace apps (29 May 2025)"
+    },
+    {
+      "id": "sl4",
+      "url": "https://docs.slack.dev/authentication/installing-with-oauth",
+      "title": "Slack: Installing with OAuth"
+    }
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "what": "Opened https://api.slack.com/apps with no session",
+      "result": "HTTP 200 page shell, sign-in handled in the browser, so not conclusive"
+    },
+    {
+      "id": "t2",
+      "what": "Fetched Slack's OpenID discovery document",
+      "result": "Found; authorization endpoint is the Sign in with Slack endpoint"
+    }
+  ]
+}

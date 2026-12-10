@@ -1,0 +1,76 @@
+{
+  "slug": "microsoft-outlook",
+  "name": "Microsoft Outlook (Entra ID)",
+  "website": "https://outlook.com",
+  "category": "Email and calendar",
+  "kind": "library",
+  "mode": "curated",
+  "checked_on": "2026-12-09",
+  "composio": { "slug": "OUTLOOK", "managed": true, "auth": ["OAUTH2", "S2S_OAUTH2"], "url": "https://docs.composio.dev/toolkits/outlook" },
+  "summary": "Registering the app is self-serve and quick. The hard part is your customers' tenants: many restrict user consent, and new multitenant apps from unverified publishers can be blocked. For B2B, plan for publisher verification through a Microsoft AI Cloud Partner Program account and for admin consent at each customer.",
+  "difficulty": { "level": 3, "label": "Moderate", "reason": "No Microsoft review of the app itself, but enterprise consent policies and publisher verification decide whether customers can actually connect." },
+  "time": {
+    "hands_on": "30 to 60 minutes for the app registration and permissions",
+    "approval_wait": "No app review. Publisher verification and customer admin consent take an unknown amount of time.",
+    "total": "Same day for your own tenant and personal accounts. Customer roll-out depends on their admins.",
+    "ev": { "t": "uncertain", "note": "Microsoft's publisher verification page describes the steps but we found no stated duration. Admin consent timing depends on each customer." }
+  },
+  "decide_first": [
+    { "text": "Pick supported account types: single tenant, multitenant, or multitenant plus personal Microsoft accounts. This decides who can sign in.", "ev": { "t": "source", "s": ["c1"], "q": "Choose a single-tenant or multitenant organizational option if you only connect work or school accounts." } },
+    { "text": "Use delegated permissions so the app acts as the signed-in user, and add only those your tools need.", "ev": { "t": "source", "s": ["c1"], "q": "choose Delegated permissions so the app acts as the signed-in user." } },
+    { "text": "If you sell to organisations, start publisher verification early. It needs a verified Microsoft AI Cloud Partner Program account and a publisher domain that is not onmicrosoft.com. No licence is required.", "ev": { "t": "source", "s": ["ms2"], "q": "No license is required to become a verified publisher." } }
+  ],
+  "steps": [
+    { "title": "New registration", "detail": "Azure portal or Entra admin centre, App registrations, New registration.", "who": "you", "ev": { "t": "source", "s": ["c1", "ms1"], "q": "open App registrations, and click New registration." } },
+    { "title": "Choose account types and add a Web redirect URI", "detail": "Select the Web platform and enter your redirect URI.", "who": "agent", "ev": { "t": "source", "s": ["c1"], "q": "Under Redirect URI, select the Web platform" } },
+    { "title": "Copy the Application (client) ID", "detail": "From the Overview page.", "who": "you", "ev": { "t": "source", "s": ["c1"], "q": "copy the Application (client) ID." } },
+    { "title": "Create a client secret and note its expiry", "detail": "Copy the secret Value (not the Secret ID) immediately. It is shown once. Put the expiry date in your calendar.", "who": "you", "ev": { "t": "source", "s": ["c1"], "q": "Use the Value, not the Secret ID." } },
+    { "title": "Add Microsoft Graph delegated permissions", "detail": "API permissions, Add a permission, Microsoft Graph, Delegated, then the scopes you use (for example Mail.Read).", "who": "agent", "ev": { "t": "source", "s": ["c1"], "q": "Add the delegated permissions that match the scopes you'll select in Composio" } },
+    { "title": "Get admin consent where needed", "detail": "If a tenant restricts user consent, a tenant admin must grant consent for the organisation.", "who": "you", "ev": { "t": "source", "s": ["c1"], "q": "If your tenant restricts user consent, have a tenant admin click Grant admin consent for your tenant on the API permissions page." } },
+    { "title": "Verify the publisher (multitenant B2B)", "detail": "Associate a verified Partner One ID with the app registration. The person doing it needs the right roles in both Entra ID and Partner Center.", "who": "you", "ev": { "t": "source", "s": ["ms2"], "q": "The developer must have a Partner One ID for a valid Microsoft AI Cloud Partner Program account that has completed the verification process." } }
+  ],
+  "requirements": [
+    { "text": "An Entra ID tenant (a free Microsoft account can create one) and rights to register apps.", "ev": { "t": "uncertain", "note": "Not checked in a live tenant. Tenants can restrict who may register apps." } },
+    { "text": "For publisher verification: a Microsoft AI Cloud Partner Program account and a custom publisher domain.", "ev": { "t": "source", "s": ["ms2"], "q": "the app's publisher domain can't be *.onmicrosoft.com to be publisher verified" } }
+  ],
+  "gotchas": [
+    { "text": "Since November 2020, if risk-based step-up consent is on, users can't consent to most newly registered multitenant apps that aren't publisher verified.", "ev": { "t": "source", "s": ["ms2"], "q": "Beginning November 2020, if risk-based step-up consent is enabled, users can't consent to most newly registered multitenant apps that aren't publisher verified." } },
+    { "text": "Microsoft recommends admins allow user consent only for verified publishers, so many tenants will block an unverified app.", "ev": { "t": "source", "s": ["ms3"], "q": "we recommend that you allow user consent only for applications that have been published by a verified publisher" } },
+    { "text": "Client secrets expire. When yours expires every connection breaks until you rotate it.", "ev": { "t": "source", "s": ["c1"], "q": "Rotate the secret before it expires." } },
+    { "text": "An 'unverified' label on the consent screen is expected for a custom app without a verified publisher.", "ev": { "t": "source", "s": ["c1"], "q": "An unverified label is expected for a custom app without a verified publisher." } }
+  ],
+  "agent_can": [
+    "Translate your tools into the exact Graph delegated permissions.",
+    "Generate the admin consent URL and a short note for each customer's IT admin.",
+    "Watch for consent errors and tell you whether it is user consent policy or a missing permission.",
+    "Remind you before the client secret expires."
+  ],
+  "you_must": [
+    "Register the app in your tenant.",
+    "Create and store the client secret.",
+    "Set up the Partner Program account and run publisher verification.",
+    "Get customer admins to grant consent."
+  ],
+  "blockers": [
+    { "blocker": "Users see 'Need admin approval'", "fix": "The tenant restricts user consent. Send the admin consent request to their IT admin, or ask them to enable the admin consent workflow.", "ev": { "t": "source", "s": ["ms3"], "q": "To allow users to request an administrator's review and approval of an application that the user isn't allowed to consent to, enable the admin consent workflow ." } }
+  ],
+  "checklist": [
+    "Choose account types",
+    "Register the app with a Web redirect URI",
+    "Create the secret and diary its expiry",
+    "Add only the delegated permissions you use",
+    "Test with a work account and a personal account",
+    "Start publisher verification for B2B",
+    "Prepare an admin consent note for customers"
+  ],
+  "sources": [
+    { "id": "c1", "url": "https://docs.composio.dev/toolkits/outlook.md", "title": "Composio: Outlook toolkit, custom OAuth setup" },
+    { "id": "ms1", "url": "https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app", "title": "Microsoft: Register an application" },
+    { "id": "ms2", "url": "https://learn.microsoft.com/en-us/entra/identity-platform/publisher-verification-overview", "title": "Microsoft: Publisher verification" },
+    { "id": "ms3", "url": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-user-consent", "title": "Microsoft: Configure user consent" }
+  ],
+  "tests": [
+    { "id": "t1", "what": "Opened portal.azure.com app registrations and entra.microsoft.com with no session", "result": "HTTP 200 page shell, sign-in handled in the browser, so not conclusive" },
+    { "id": "t2", "what": "Fetched https://login.microsoftonline.com/common/v2.0/.well-known/openid-configuration", "result": "Found. Authorise endpoint https://login.microsoftonline.com/common/oauth2/v2.0/authorize. The document does not list PKCE methods" }
+  ]
+}

@@ -1,0 +1,4017 @@
+{
+ "source": "https://docs.composio.dev/toolkits.md",
+ "fetched_at": "2026-12-09T05:01:23.339Z",
+ "count": 351,
+ "toolkits": [
+  {
+   "name": "Acuity Scheduling",
+   "page": "acuity_scheduling",
+   "slug": "ACUITY_SCHEDULING",
+   "tools": 36,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "BASIC"
+   ],
+   "managed": false
+  },
+  {
+   "name": "AdRoll",
+   "page": "adroll",
+   "slug": "ADROLL",
+   "tools": 51,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Affinity",
+   "page": "affinity",
+   "slug": "AFFINITY",
+   "tools": 130,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Aha!",
+   "page": "aha",
+   "slug": "AHA",
+   "tools": 112,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Ahrefs",
+   "page": "ahrefs",
+   "slug": "AHREFS",
+   "tools": 46,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Aikido Security",
+   "page": "aikido",
+   "slug": "AIKIDO",
+   "tools": 219,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Aircall",
+   "page": "aircall",
+   "slug": "AIRCALL",
+   "tools": 48,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "BASIC"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Airtable",
+   "page": "airtable",
+   "slug": "AIRTABLE",
+   "tools": 28,
+   "triggers": 6,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Alpaca",
+   "page": "alpaca",
+   "slug": "ALPACA",
+   "tools": 103,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Anaplan",
+   "page": "anaplan",
+   "slug": "ANAPLAN",
+   "tools": 120,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Apaleo",
+   "page": "apaleo",
+   "slug": "APALEO",
+   "tools": 29,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Asana",
+   "page": "asana",
+   "slug": "ASANA",
+   "tools": 247,
+   "triggers": 6,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Attio",
+   "page": "attio",
+   "slug": "ATTIO",
+   "tools": 114,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Auth0",
+   "page": "auth0",
+   "slug": "AUTH0",
+   "tools": 469,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "AWeber",
+   "page": "aweber",
+   "slug": "AWEBER",
+   "tools": 32,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Azure Blob Storage",
+   "page": "azure_blob_storage",
+   "slug": "AZURE_BLOB_STORAGE",
+   "tools": 57,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Azure DevOps",
+   "page": "azure_devops",
+   "slug": "AZURE_DEVOPS",
+   "tools": 795,
+   "triggers": 0,
+   "auth": [
+    "BASIC",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Azure Monitor Activity Log",
+   "page": "azure_monitor_activity_log",
+   "slug": "AZURE_MONITOR_ACTIVITY_LOG",
+   "tools": 2,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "BambooHR",
+   "page": "bamboohr",
+   "slug": "BAMBOOHR",
+   "tools": 48,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Basecamp",
+   "page": "basecamp",
+   "slug": "BASECAMP",
+   "tools": 331,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Beeminder",
+   "page": "beeminder",
+   "slug": "BEEMINDER",
+   "tools": 5,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "bexio",
+   "page": "bexio",
+   "slug": "BEXIO",
+   "tools": 309,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "BEARER_TOKEN"
+   ],
+   "managed": false
+  },
+  {
+   "name": "BigCommerce",
+   "page": "bigcommerce",
+   "slug": "BIGCOMMERCE",
+   "tools": 532,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Bitbucket",
+   "page": "bitbucket",
+   "slug": "BITBUCKET",
+   "tools": 124,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Bitly",
+   "page": "bitly",
+   "slug": "BITLY",
+   "tools": 85,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Blackbaud",
+   "page": "blackbaud",
+   "slug": "BLACKBAUD",
+   "tools": 5,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Blackboard",
+   "page": "blackboard",
+   "slug": "BLACKBOARD",
+   "tools": 314,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Boldsign",
+   "page": "boldsign",
+   "slug": "BOLDSIGN",
+   "tools": 14,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Borneo",
+   "page": "borneo",
+   "slug": "BORNEO",
+   "tools": 153,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Box",
+   "page": "box",
+   "slug": "BOX",
+   "tools": 286,
+   "triggers": 20,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Box MCP",
+   "page": "box_mcp",
+   "slug": "BOX_MCP",
+   "tools": 21,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Brevo",
+   "page": "brevo",
+   "slug": "BREVO",
+   "tools": 62,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Brex",
+   "page": "brex",
+   "slug": "BREX",
+   "tools": 84,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Buddy.Works",
+   "page": "buddy_works",
+   "slug": "BUDDY_WORKS",
+   "tools": 265,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "BEARER_TOKEN"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Buffer",
+   "page": "buffer",
+   "slug": "BUFFER",
+   "tools": 11,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Cal",
+   "page": "cal",
+   "slug": "CAL",
+   "tools": 177,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Calendly",
+   "page": "calendly",
+   "slug": "CALENDLY",
+   "tools": 57,
+   "triggers": 10,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Canva",
+   "page": "canva",
+   "slug": "CANVA",
+   "tools": 53,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Canvas",
+   "page": "canvas",
+   "slug": "CANVAS",
+   "tools": 574,
+   "triggers": 6,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Capsule CRM",
+   "page": "capsule_crm",
+   "slug": "CAPSULE_CRM",
+   "tools": 113,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Carta",
+   "page": "carta",
+   "slug": "CARTA",
+   "tools": 96,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "CleverReach",
+   "page": "cleverreach",
+   "slug": "CLEVERREACH",
+   "tools": 87,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "ClickFunnels 2.0",
+   "page": "clickfunnels",
+   "slug": "CLICKFUNNELS",
+   "tools": 476,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "ClickUp",
+   "page": "clickup",
+   "slug": "CLICKUP",
+   "tools": 165,
+   "triggers": 21,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Clio Manage",
+   "page": "clio_manage",
+   "slug": "CLIO_MANAGE",
+   "tools": 99,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Clockify",
+   "page": "clockify",
+   "slug": "CLOCKIFY",
+   "tools": 76,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Cloud 66",
+   "page": "cloud_66",
+   "slug": "CLOUD_66",
+   "tools": 102,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Clover",
+   "page": "clover",
+   "slug": "CLOVER",
+   "tools": 209,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Confluence",
+   "page": "confluence",
+   "slug": "CONFLUENCE",
+   "tools": 75,
+   "triggers": 23,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Constant Contact",
+   "page": "constant_contact",
+   "slug": "CONSTANT_CONTACT",
+   "tools": 99,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Contacts+",
+   "page": "contacts_plus",
+   "slug": "CONTACTS_PLUS",
+   "tools": 13,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Contentful",
+   "page": "contentful",
+   "slug": "CONTENTFUL",
+   "tools": 126,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Coupa",
+   "page": "coupa",
+   "slug": "COUPA",
+   "tools": 384,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Crowdin",
+   "page": "crowdin",
+   "slug": "CROWDIN",
+   "tools": 233,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "D2L Brightspace",
+   "page": "d2lbrightspace",
+   "slug": "D2LBRIGHTSPACE",
+   "tools": 45,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Dart",
+   "page": "dart",
+   "slug": "DART",
+   "tools": 18,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Databricks",
+   "page": "databricks",
+   "slug": "DATABRICKS",
+   "tools": 427,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Datadog",
+   "page": "datadog",
+   "slug": "DATADOG",
+   "tools": 256,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY",
+    "BEARER_TOKEN"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Daytona",
+   "page": "daytona",
+   "slug": "DAYTONA",
+   "tools": 310,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "dbt Cloud",
+   "page": "dbt_cloud",
+   "slug": "DBT_CLOUD",
+   "tools": 20,
+   "triggers": 0,
+   "auth": [
+    "BEARER_TOKEN",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Deel",
+   "page": "deel",
+   "slug": "DEEL",
+   "tools": 436,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Deputy",
+   "page": "deputy",
+   "slug": "DEPUTY",
+   "tools": 247,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Dialogflow CX",
+   "page": "dialogflow_cx",
+   "slug": "DIALOGFLOW_CX",
+   "tools": 158,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Dialpad",
+   "page": "dialpad",
+   "slug": "DIALPAD",
+   "tools": 192,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "DigitalOcean",
+   "page": "digital_ocean",
+   "slug": "DIGITAL_OCEAN",
+   "tools": 55,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Discord",
+   "page": "discord",
+   "slug": "DISCORD",
+   "tools": 28,
+   "triggers": 1,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Discord Bot",
+   "page": "discordbot",
+   "slug": "DISCORDBOT",
+   "tools": 169,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Disqus",
+   "page": "disqus",
+   "slug": "DISQUS",
+   "tools": 148,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "DocuSign",
+   "page": "docusign",
+   "slug": "DOCUSIGN",
+   "tools": 338,
+   "triggers": 20,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Dribbble",
+   "page": "dribbble",
+   "slug": "DRIBBBLE",
+   "tools": 12,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Dropbox",
+   "page": "dropbox",
+   "slug": "DROPBOX",
+   "tools": 178,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Dropbox Sign",
+   "page": "dropbox_sign",
+   "slug": "DROPBOX_SIGN",
+   "tools": 56,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Dub",
+   "page": "dub",
+   "slug": "DUB",
+   "tools": 17,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Dynamics 365",
+   "page": "dynamics365",
+   "slug": "DYNAMICS365",
+   "tools": 119,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Dynatrace",
+   "page": "dynatrace",
+   "slug": "DYNATRACE",
+   "tools": 170,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Egnyte",
+   "page": "egnyte",
+   "slug": "EGNYTE",
+   "tools": 60,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Epic Games",
+   "page": "epic_games",
+   "slug": "EPIC_GAMES",
+   "tools": 28,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Eventbrite",
+   "page": "eventbrite",
+   "slug": "EVENTBRITE",
+   "tools": 95,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Excel",
+   "page": "excel",
+   "slug": "EXCEL",
+   "tools": 125,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Exist",
+   "page": "exist",
+   "slug": "EXIST",
+   "tools": 12,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Facebook",
+   "page": "facebook",
+   "slug": "FACEBOOK",
+   "tools": 76,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Fathom",
+   "page": "fathom",
+   "slug": "FATHOM",
+   "tools": 10,
+   "triggers": 1,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Figma",
+   "page": "figma",
+   "slug": "FIGMA",
+   "tools": 53,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Follow Up Boss",
+   "page": "follow_up_boss",
+   "slug": "FOLLOW_UP_BOSS",
+   "tools": 112,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Frame.io V4",
+   "page": "frame_io_v4",
+   "slug": "FRAME_IO_V4",
+   "tools": 97,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Freeagent",
+   "page": "freeagent",
+   "slug": "FREEAGENT",
+   "tools": 107,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "freee",
+   "page": "freee",
+   "slug": "FREEE",
+   "tools": 267,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "FreshBooks",
+   "page": "freshbooks",
+   "slug": "FRESHBOOKS",
+   "tools": 10,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Freshsales",
+   "page": "freshsales",
+   "slug": "FRESHSALES",
+   "tools": 104,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Front",
+   "page": "front",
+   "slug": "FRONT",
+   "tools": 180,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "GetResponse",
+   "page": "getresponse",
+   "slug": "GETRESPONSE",
+   "tools": 213,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "GitHub",
+   "page": "github",
+   "slug": "GITHUB",
+   "tools": 1332,
+   "triggers": 46,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "GitLab",
+   "page": "gitlab",
+   "slug": "GITLAB",
+   "tools": 317,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Gmail",
+   "page": "gmail",
+   "slug": "GMAIL",
+   "tools": 63,
+   "triggers": 2,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Gong",
+   "page": "gong",
+   "slug": "GONG",
+   "tools": 58,
+   "triggers": 0,
+   "auth": [
+    "BASIC",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Admin",
+   "page": "google_admin",
+   "slug": "GOOGLE_ADMIN",
+   "tools": 14,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Google Ads",
+   "page": "googleads",
+   "slug": "GOOGLEADS",
+   "tools": 78,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google AdSense",
+   "page": "google_adsense",
+   "slug": "GOOGLE_ADSENSE",
+   "tools": 33,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Analytics",
+   "page": "google_analytics",
+   "slug": "GOOGLE_ANALYTICS",
+   "tools": 84,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Apps Script",
+   "page": "google_apps_script",
+   "slug": "GOOGLE_APPS_SCRIPT",
+   "tools": 16,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Google BigQuery",
+   "page": "googlebigquery",
+   "slug": "GOOGLEBIGQUERY",
+   "tools": 63,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "GOOGLE_SERVICE_ACCOUNT"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Business Profile",
+   "page": "google_business_profile",
+   "slug": "GOOGLE_BUSINESS_PROFILE",
+   "tools": 56,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Calendar",
+   "page": "googlecalendar",
+   "slug": "GOOGLECALENDAR",
+   "tools": 50,
+   "triggers": 6,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Chat",
+   "page": "google_chat",
+   "slug": "GOOGLE_CHAT",
+   "tools": 46,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Google Classroom",
+   "page": "google_classroom",
+   "slug": "GOOGLE_CLASSROOM",
+   "tools": 100,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Cloud Console",
+   "page": "google_cloud_console",
+   "slug": "GOOGLE_CLOUD_CONSOLE",
+   "tools": 2,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Google Cloud Logging",
+   "page": "google_cloud_logging",
+   "slug": "GOOGLE_CLOUD_LOGGING",
+   "tools": 64,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Google Data Studio",
+   "page": "google_data_studio",
+   "slug": "GOOGLE_DATA_STUDIO",
+   "tools": 5,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Google Docs",
+   "page": "googledocs",
+   "slug": "GOOGLEDOCS",
+   "tools": 48,
+   "triggers": 10,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Drive",
+   "page": "googledrive",
+   "slug": "GOOGLEDRIVE",
+   "tools": 105,
+   "triggers": 7,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Drive Activity",
+   "page": "google_drive_activity",
+   "slug": "GOOGLE_DRIVE_ACTIVITY",
+   "tools": 1,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Google Keep",
+   "page": "googlekeep",
+   "slug": "GOOGLEKEEP",
+   "tools": 7,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Google Maps",
+   "page": "google_maps",
+   "slug": "GOOGLE_MAPS",
+   "tools": 27,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Meet",
+   "page": "googlemeet",
+   "slug": "GOOGLEMEET",
+   "tools": 25,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Merchant Center",
+   "page": "google_merchant",
+   "slug": "GOOGLE_MERCHANT",
+   "tools": 123,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Google Photos",
+   "page": "googlephotos",
+   "slug": "GOOGLEPHOTOS",
+   "tools": 14,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Search Console",
+   "page": "google_search_console",
+   "slug": "GOOGLE_SEARCH_CONSOLE",
+   "tools": 14,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Sheets",
+   "page": "googlesheets",
+   "slug": "GOOGLESHEETS",
+   "tools": 58,
+   "triggers": 16,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Site Verification",
+   "page": "google_site_verification",
+   "slug": "GOOGLE_SITE_VERIFICATION",
+   "tools": 7,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Google Slides",
+   "page": "googleslides",
+   "slug": "GOOGLESLIDES",
+   "tools": 8,
+   "triggers": 1,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Super",
+   "page": "googlesuper",
+   "slug": "GOOGLESUPER",
+   "tools": 578,
+   "triggers": 47,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Google Tag Manager",
+   "page": "google_tag_manager",
+   "slug": "GOOGLE_TAG_MANAGER",
+   "tools": 60,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Google Tasks",
+   "page": "googletasks",
+   "slug": "GOOGLETASKS",
+   "tools": 18,
+   "triggers": 5,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Googlecontacts",
+   "page": "googlecontacts",
+   "slug": "GOOGLECONTACTS",
+   "tools": 25,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Googleforms",
+   "page": "googleforms",
+   "slug": "GOOGLEFORMS",
+   "tools": 10,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Gorgias",
+   "page": "gorgias",
+   "slug": "GORGIAS",
+   "tools": 56,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "GoTo Training",
+   "page": "go_to_training",
+   "slug": "GO_TO_TRAINING",
+   "tools": 28,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Greenhouse",
+   "page": "greenhouse",
+   "slug": "GREENHOUSE",
+   "tools": 134,
+   "triggers": 0,
+   "auth": [
+    "S2S_OAUTH2",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Gumroad",
+   "page": "gumroad",
+   "slug": "GUMROAD",
+   "tools": 13,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Gusto",
+   "page": "gusto",
+   "slug": "GUSTO",
+   "tools": 192,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "HaloPSA",
+   "page": "halopsa",
+   "slug": "HALOPSA",
+   "tools": 85,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Harvest",
+   "page": "harvest",
+   "slug": "HARVEST",
+   "tools": 60,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Help Scout",
+   "page": "help_scout",
+   "slug": "HELP_SCOUT",
+   "tools": 129,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "HighLevel Agency",
+   "page": "highlevel_agency",
+   "slug": "HIGHLEVEL_AGENCY",
+   "tools": 16,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "HighLevel Location",
+   "page": "highlevel_location",
+   "slug": "HIGHLEVEL_LOCATION",
+   "tools": 555,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "BEARER_TOKEN"
+   ],
+   "managed": false
+  },
+  {
+   "name": "HubSpot",
+   "page": "hubspot",
+   "slug": "HUBSPOT",
+   "tools": 355,
+   "triggers": 2,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Hugging Face",
+   "page": "hugging_face",
+   "slug": "HUGGING_FACE",
+   "tools": 136,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Infisical",
+   "page": "infisical",
+   "slug": "INFISICAL",
+   "tools": 905,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "BEARER_TOKEN"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Instagram",
+   "page": "instagram",
+   "slug": "INSTAGRAM",
+   "tools": 40,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Intercom",
+   "page": "intercom",
+   "slug": "INTERCOM",
+   "tools": 138,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Ironclad",
+   "page": "ironclad",
+   "slug": "IRONCLAD",
+   "tools": 80,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Jira",
+   "page": "jira",
+   "slug": "JIRA",
+   "tools": 172,
+   "triggers": 17,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Jira Service Management",
+   "page": "jira_service_management",
+   "slug": "JIRA_SERVICE_MANAGEMENT",
+   "tools": 421,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Jobber",
+   "page": "jobber",
+   "slug": "JOBBER",
+   "tools": 36,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Judge.me",
+   "page": "judge_me",
+   "slug": "JUDGE_ME",
+   "tools": 34,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Kick",
+   "page": "kick",
+   "slug": "KICK",
+   "tools": 25,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Kintone REST",
+   "page": "kintone_rest",
+   "slug": "KINTONE_REST",
+   "tools": 55,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Kit",
+   "page": "kit",
+   "slug": "KIT",
+   "tools": 57,
+   "triggers": 17,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Klaviyo",
+   "page": "klaviyo",
+   "slug": "KLAVIYO",
+   "tools": 443,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Kommo",
+   "page": "kommo",
+   "slug": "KOMMO",
+   "tools": 62,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Kroger",
+   "page": "kroger",
+   "slug": "KROGER",
+   "tools": 13,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Lark",
+   "page": "lark",
+   "slug": "LARK",
+   "tools": 451,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "LaunchDarkly",
+   "page": "launch_darkly",
+   "slug": "LAUNCH_DARKLY",
+   "tools": 248,
+   "triggers": 16,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Lawmatics",
+   "page": "lawmatics",
+   "slug": "LAWMATICS",
+   "tools": 171,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Lever",
+   "page": "lever",
+   "slug": "LEVER",
+   "tools": 64,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Lightspeed Retail X-Series",
+   "page": "lightspeed",
+   "slug": "LIGHTSPEED",
+   "tools": 7,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Linear",
+   "page": "linear",
+   "slug": "LINEAR",
+   "tools": 48,
+   "triggers": 12,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "LinkedIn",
+   "page": "linkedin",
+   "slug": "LINKEDIN",
+   "tools": 31,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Linkedin Ads",
+   "page": "linkedin_ads",
+   "slug": "LINKEDIN_ADS",
+   "tools": 28,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Linkhut",
+   "page": "linkhut",
+   "slug": "LINKHUT",
+   "tools": 4,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Linode",
+   "page": "linode",
+   "slug": "LINODE",
+   "tools": 418,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "LiveChat",
+   "page": "livechat",
+   "slug": "LIVECHAT",
+   "tools": 111,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Lodgify",
+   "page": "lodgify",
+   "slug": "LODGIFY",
+   "tools": 30,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Mailchimp",
+   "page": "mailchimp",
+   "slug": "MAILCHIMP",
+   "tools": 278,
+   "triggers": 4,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "MailUp",
+   "page": "mail_up",
+   "slug": "MAIL_UP",
+   "tools": 151,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Matterport",
+   "page": "matterport",
+   "slug": "MATTERPORT",
+   "tools": 6,
+   "triggers": 0,
+   "auth": [
+    "BASIC",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "MeisterTask",
+   "page": "meister_task",
+   "slug": "MEISTER_TASK",
+   "tools": 100,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Meta Ads",
+   "page": "metaads",
+   "slug": "METAADS",
+   "tools": 102,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Microsoft 365",
+   "page": "microsoft_365",
+   "slug": "MICROSOFT_365",
+   "tools": 1208,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "page": "microsoft_copilot",
+   "slug": "MICROSOFT_COPILOT",
+   "tools": 74,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Microsoft Advertising",
+   "page": "microsoft_advertising",
+   "slug": "MICROSOFT_ADVERTISING",
+   "tools": 14,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Microsoft Bookings",
+   "page": "microsoft_bookings",
+   "slug": "MICROSOFT_BOOKINGS",
+   "tools": 35,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Microsoft Dataverse",
+   "page": "microsoft_dataverse",
+   "slug": "MICROSOFT_DATAVERSE",
+   "tools": 27,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Microsoft Defender",
+   "page": "microsoft_defender",
+   "slug": "MICROSOFT_DEFENDER",
+   "tools": 89,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Microsoft Dynamics 365 Business Central",
+   "page": "microsoft_dynamics_365_business_central",
+   "slug": "MICROSOFT_DYNAMICS_365_BUSINESS_CENTRAL",
+   "tools": 298,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "page": "microsoft_entra_id",
+   "slug": "MICROSOFT_ENTRA_ID",
+   "tools": 77,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Microsoft Fabric",
+   "page": "microsoft_fabric",
+   "slug": "MICROSOFT_FABRIC",
+   "tools": 834,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Microsoft Intune",
+   "page": "microsoft_intune",
+   "slug": "MICROSOFT_INTUNE",
+   "tools": 250,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Microsoft OneNote",
+   "page": "onenote",
+   "slug": "ONENOTE",
+   "tools": 88,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Microsoft Planner",
+   "page": "microsoft_planner",
+   "slug": "MICROSOFT_PLANNER",
+   "tools": 46,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Microsoft Power Bi",
+   "page": "microsoft_power_bi",
+   "slug": "MICROSOFT_POWER_BI",
+   "tools": 279,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Microsoft PowerPoint",
+   "page": "microsoft_powerpoint",
+   "slug": "MICROSOFT_POWERPOINT",
+   "tools": 30,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Microsoft Purview",
+   "page": "microsoft_purview",
+   "slug": "MICROSOFT_PURVIEW",
+   "tools": 213,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Microsoft Sentinel",
+   "page": "microsoft_sentinel",
+   "slug": "MICROSOFT_SENTINEL",
+   "tools": 91,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Microsoft Teams",
+   "page": "microsoft_teams",
+   "slug": "MICROSOFT_TEAMS",
+   "tools": 253,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Microsoft To Do",
+   "page": "microsoft_todo",
+   "slug": "MICROSOFT_TODO",
+   "tools": 25,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Microsoft Viva Engage",
+   "page": "microsoft_viva_engage",
+   "slug": "MICROSOFT_VIVA_ENGAGE",
+   "tools": 19,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Microsoft Word",
+   "page": "microsoft_word",
+   "slug": "MICROSOFT_WORD",
+   "tools": 23,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Miro",
+   "page": "miro",
+   "slug": "MIRO",
+   "tools": 89,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Mixcloud",
+   "page": "mixcloud",
+   "slug": "MIXCLOUD",
+   "tools": 48,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Monday",
+   "page": "monday",
+   "slug": "MONDAY",
+   "tools": 126,
+   "triggers": 17,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Money Forward",
+   "page": "money_forward",
+   "slug": "MONEY_FORWARD",
+   "tools": 23,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Moneybird",
+   "page": "moneybird",
+   "slug": "MONEYBIRD",
+   "tools": 32,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Mural",
+   "page": "mural",
+   "slug": "MURAL",
+   "tools": 40,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Neo4J",
+   "page": "neo4j",
+   "slug": "NEO4J",
+   "tools": 21,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "BASIC",
+    "API_KEY",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Neon",
+   "page": "neon",
+   "slug": "NEON",
+   "tools": 110,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Netsuite",
+   "page": "netsuite",
+   "slug": "NETSUITE",
+   "tools": 86,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Nmbrs",
+   "page": "nmbrs",
+   "slug": "NMBRS",
+   "tools": 128,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "NotebookLM",
+   "page": "notebook_lm",
+   "slug": "NOTEBOOK_LM",
+   "tools": 11,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Notion",
+   "page": "notion",
+   "slug": "NOTION",
+   "tools": 62,
+   "triggers": 8,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Omnisend",
+   "page": "omnisend",
+   "slug": "OMNISEND",
+   "tools": 43,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "OneDrive",
+   "page": "one_drive",
+   "slug": "ONE_DRIVE",
+   "tools": 103,
+   "triggers": 9,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "ORCID",
+   "page": "orcid",
+   "slug": "ORCID",
+   "tools": 12,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Outlook",
+   "page": "outlook",
+   "slug": "OUTLOOK",
+   "tools": 336,
+   "triggers": 5,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "PagerDuty",
+   "page": "pagerduty",
+   "slug": "PAGERDUTY",
+   "tools": 368,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Parma",
+   "page": "parma",
+   "slug": "PARMA",
+   "tools": 23,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "PayPal Zettle",
+   "page": "zettle",
+   "slug": "ZETTLE",
+   "tools": 55,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Pinecone",
+   "page": "pinecone",
+   "slug": "PINECONE",
+   "tools": 48,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "PingOne",
+   "page": "pingone",
+   "slug": "PINGONE",
+   "tools": 250,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Pinterest",
+   "page": "pinterest",
+   "slug": "PINTEREST",
+   "tools": 27,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Pinterest Ads",
+   "page": "pinterest_ads",
+   "slug": "PINTEREST_ADS",
+   "tools": 14,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Pipedrive",
+   "page": "pipedrive",
+   "slug": "PIPEDRIVE",
+   "tools": 408,
+   "triggers": 3,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "PlanetScale",
+   "page": "planetscale",
+   "slug": "PLANETSCALE",
+   "tools": 245,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Podio",
+   "page": "podio",
+   "slug": "PODIO",
+   "tools": 143,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Polar",
+   "page": "polar",
+   "slug": "POLAR",
+   "tools": 134,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Printful",
+   "page": "printful",
+   "slug": "PRINTFUL",
+   "tools": 107,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Prisma",
+   "page": "prisma",
+   "slug": "PRISMA",
+   "tools": 51,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Procore Company Admin",
+   "page": "procore_company_admin",
+   "slug": "PROCORE_COMPANY_ADMIN",
+   "tools": 157,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Procore Core",
+   "page": "procore_core",
+   "slug": "PROCORE_CORE",
+   "tools": 444,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Procore Field Operations",
+   "page": "procore_field_operations",
+   "slug": "PROCORE_FIELD_OPERATIONS",
+   "tools": 399,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Procore Financials",
+   "page": "procore_financials",
+   "slug": "PROCORE_FINANCIALS",
+   "tools": 528,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Procore Preconstruction",
+   "page": "procore_preconstruction",
+   "slug": "PROCORE_PRECONSTRUCTION",
+   "tools": 184,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Procore Project Documents",
+   "page": "procore_project_documents",
+   "slug": "PROCORE_PROJECT_DOCUMENTS",
+   "tools": 500,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Procore Quality & Safety",
+   "page": "procore_quality_safety",
+   "slug": "PROCORE_QUALITY_SAFETY",
+   "tools": 595,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Procore Resource Management",
+   "page": "procore_resource_management",
+   "slug": "PROCORE_RESOURCE_MANAGEMENT",
+   "tools": 406,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Product Hunt",
+   "page": "product_hunt",
+   "slug": "PRODUCT_HUNT",
+   "tools": 24,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "BEARER_TOKEN"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Productboard",
+   "page": "productboard",
+   "slug": "PRODUCTBOARD",
+   "tools": 99,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Pushbullet",
+   "page": "pushbullet",
+   "slug": "PUSHBULLET",
+   "tools": 15,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "QuickBooks",
+   "page": "quickbooks",
+   "slug": "QUICKBOOKS",
+   "tools": 124,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Quire",
+   "page": "quire",
+   "slug": "QUIRE",
+   "tools": 102,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Railway",
+   "page": "railway",
+   "slug": "RAILWAY",
+   "tools": 372,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Railway MCP",
+   "page": "railway_mcp",
+   "slug": "RAILWAY_MCP",
+   "tools": 46,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Ramp",
+   "page": "ramp",
+   "slug": "RAMP",
+   "tools": 186,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Razorpay",
+   "page": "razorpay",
+   "slug": "RAZORPAY",
+   "tools": 42,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "RD Station Marketing",
+   "page": "rd_station_marketing",
+   "slug": "RD_STATION_MARKETING",
+   "tools": 38,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Rebrandly",
+   "page": "rebrandly",
+   "slug": "REBRANDLY",
+   "tools": 22,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Recruitee",
+   "page": "recruitee",
+   "slug": "RECRUITEE",
+   "tools": 27,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Reddit",
+   "page": "reddit",
+   "slug": "REDDIT",
+   "tools": 50,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Reddit Ads",
+   "page": "reddit_ads",
+   "slug": "REDDIT_ADS",
+   "tools": 84,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Resend",
+   "page": "resend",
+   "slug": "RESEND",
+   "tools": 113,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Rillet",
+   "page": "rillet",
+   "slug": "RILLET",
+   "tools": 174,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2",
+    "DCR_OAUTH"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Roam",
+   "page": "roam",
+   "slug": "ROAM",
+   "tools": 39,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Roblox",
+   "page": "roblox",
+   "slug": "ROBLOX",
+   "tools": 347,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Sage Intacct",
+   "page": "sage_intacct",
+   "slug": "SAGE_INTACCT",
+   "tools": 26,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Salesforce",
+   "page": "salesforce",
+   "slug": "SALESFORCE",
+   "tools": 595,
+   "triggers": 7,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Salesforce Data 360",
+   "page": "salesforce_data_360",
+   "slug": "SALESFORCE_DATA_360",
+   "tools": 424,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Salesforce Service Cloud",
+   "page": "salesforce_service_cloud",
+   "slug": "SALESFORCE_SERVICE_CLOUD",
+   "tools": 24,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "SavvyCal",
+   "page": "savvycal",
+   "slug": "SAVVYCAL",
+   "tools": 22,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Scheduleonce",
+   "page": "scheduleonce",
+   "slug": "SCHEDULEONCE",
+   "tools": 27,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Sendloop",
+   "page": "sendloop",
+   "slug": "SENDLOOP",
+   "tools": 5,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Sentry",
+   "page": "sentry",
+   "slug": "SENTRY",
+   "tools": 212,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Servicem8",
+   "page": "servicem8",
+   "slug": "SERVICEM8",
+   "tools": 61,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "ServiceNow",
+   "page": "servicenow",
+   "slug": "SERVICENOW",
+   "tools": 172,
+   "triggers": 0,
+   "auth": [
+    "BASIC",
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "SharePoint",
+   "page": "share_point",
+   "slug": "SHARE_POINT",
+   "tools": 153,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "SharePoint Graph",
+   "page": "sharepoint_graph",
+   "slug": "SHAREPOINT_GRAPH",
+   "tools": 190,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Shippo",
+   "page": "shippo",
+   "slug": "SHIPPO",
+   "tools": 96,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Shopify",
+   "page": "shopify",
+   "slug": "SHOPIFY",
+   "tools": 478,
+   "triggers": 45,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Shutterstock",
+   "page": "shutterstock",
+   "slug": "SHUTTERSTOCK",
+   "tools": 112,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "BASIC"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Signeasy",
+   "page": "signeasy",
+   "slug": "SIGNEASY",
+   "tools": 67,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "SignNow",
+   "page": "sign_now",
+   "slug": "SIGN_NOW",
+   "tools": 333,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Site24x7",
+   "page": "site24x7",
+   "slug": "SITE24X7",
+   "tools": 455,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Slack",
+   "page": "slack",
+   "slug": "SLACK",
+   "tools": 174,
+   "triggers": 9,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Slackbot",
+   "page": "slackbot",
+   "slug": "SLACKBOT",
+   "tools": 108,
+   "triggers": 9,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Smartsheet",
+   "page": "smartsheet",
+   "slug": "SMARTSHEET",
+   "tools": 185,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "BEARER_TOKEN"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Smokeball",
+   "page": "smokeball",
+   "slug": "SMOKEBALL",
+   "tools": 168,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Snapchat",
+   "page": "snapchat",
+   "slug": "SNAPCHAT",
+   "tools": 144,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Snowflake",
+   "page": "snowflake",
+   "slug": "SNOWFLAKE",
+   "tools": 409,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Snyk",
+   "page": "snyk",
+   "slug": "SNYK",
+   "tools": 71,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Soundcloud",
+   "page": "soundcloud",
+   "slug": "SOUNDCLOUD",
+   "tools": 67,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Splitwise",
+   "page": "splitwise",
+   "slug": "SPLITWISE",
+   "tools": 27,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Spotify",
+   "page": "spotify",
+   "slug": "SPOTIFY",
+   "tools": 91,
+   "triggers": 3,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Spreaker",
+   "page": "spreaker",
+   "slug": "SPREAKER",
+   "tools": 75,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Square",
+   "page": "square",
+   "slug": "SQUARE",
+   "tools": 122,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Squarespace",
+   "page": "squarespace",
+   "slug": "SQUARESPACE",
+   "tools": 52,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Stack Exchange",
+   "page": "stack_exchange",
+   "slug": "STACK_EXCHANGE",
+   "tools": 121,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Storyblok",
+   "page": "storyblok",
+   "slug": "STORYBLOK",
+   "tools": 10,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Stripe",
+   "page": "stripe",
+   "slug": "STRIPE",
+   "tools": 435,
+   "triggers": 40,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Supabase",
+   "page": "supabase",
+   "slug": "SUPABASE",
+   "tools": 235,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "SurveyMonkey",
+   "page": "survey_monkey",
+   "slug": "SURVEY_MONKEY",
+   "tools": 22,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Tally",
+   "page": "tally",
+   "slug": "TALLY",
+   "tools": 18,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Teamleader Focus",
+   "page": "teamleader",
+   "slug": "TEAMLEADER",
+   "tools": 278,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Threads",
+   "page": "threads",
+   "slug": "THREADS",
+   "tools": 24,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Ticketmaster",
+   "page": "ticketmaster",
+   "slug": "TICKETMASTER",
+   "tools": 15,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Ticktick",
+   "page": "ticktick",
+   "slug": "TICKTICK",
+   "tools": 49,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "TIDAL",
+   "page": "tidal",
+   "slug": "TIDAL",
+   "tools": 102,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "TidyCal",
+   "page": "tidycal",
+   "slug": "TIDYCAL",
+   "tools": 65,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Tiktok",
+   "page": "tiktok",
+   "slug": "TIKTOK",
+   "tools": 9,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "TikTok Ads",
+   "page": "tiktok_ads",
+   "slug": "TIKTOK_ADS",
+   "tools": 404,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Timely",
+   "page": "timely",
+   "slug": "TIMELY",
+   "tools": 46,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Tipalti",
+   "page": "tipalti",
+   "slug": "TIPALTI",
+   "tools": 38,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Todoist",
+   "page": "todoist",
+   "slug": "TODOIST",
+   "tools": 84,
+   "triggers": 1,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Toneden",
+   "page": "toneden",
+   "slug": "TONEDEN",
+   "tools": 26,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Trello",
+   "page": "trello",
+   "slug": "TRELLO",
+   "tools": 336,
+   "triggers": 43,
+   "auth": [
+    "OAUTH1"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Twitch",
+   "page": "twitch",
+   "slug": "TWITCH",
+   "tools": 131,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Twitter",
+   "page": "twitter",
+   "slug": "TWITTER",
+   "tools": 87,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Typeform",
+   "page": "typeform",
+   "slug": "TYPEFORM",
+   "tools": 36,
+   "triggers": 1,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Universe",
+   "page": "universe",
+   "slug": "UNIVERSE",
+   "tools": 129,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Unsplash",
+   "page": "unsplash",
+   "slug": "UNSPLASH",
+   "tools": 29,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Vercel",
+   "page": "vercel",
+   "slug": "VERCEL",
+   "tools": 414,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Vibe",
+   "page": "vibe",
+   "slug": "VIBE",
+   "tools": 13,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "S2S_OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Vimeo",
+   "page": "vimeo",
+   "slug": "VIMEO",
+   "tools": 50,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "WakaTime",
+   "page": "wakatime",
+   "slug": "WAKATIME",
+   "tools": 17,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Webex",
+   "page": "webex",
+   "slug": "WEBEX",
+   "tools": 26,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Webex Calling",
+   "page": "webex_calling",
+   "slug": "WEBEX_CALLING",
+   "tools": 1168,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Webflow",
+   "page": "webflow",
+   "slug": "WEBFLOW",
+   "tools": 61,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "WhatsApp",
+   "page": "whatsapp",
+   "slug": "WHATSAPP",
+   "tools": 127,
+   "triggers": 1,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Whop",
+   "page": "whop",
+   "slug": "WHOP",
+   "tools": 46,
+   "triggers": 0,
+   "auth": [
+    "API_KEY",
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Wix",
+   "page": "wix",
+   "slug": "WIX",
+   "tools": 147,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "WordPress.com",
+   "page": "wordpress_com",
+   "slug": "WORDPRESS_COM",
+   "tools": 26,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Workable",
+   "page": "workable",
+   "slug": "WORKABLE",
+   "tools": 42,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Workday",
+   "page": "workday",
+   "slug": "WORKDAY",
+   "tools": 588,
+   "triggers": 13,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Workday Adaptive Planning",
+   "page": "workday_adaptive_planning",
+   "slug": "WORKDAY_ADAPTIVE_PLANNING",
+   "tools": 56,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Wrike",
+   "page": "wrike",
+   "slug": "WRIKE",
+   "tools": 144,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "X MCP",
+   "page": "x_mcp",
+   "slug": "X_MCP",
+   "tools": 96,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Xero",
+   "page": "xero",
+   "slug": "XERO",
+   "tools": 109,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Yandex",
+   "page": "yandex",
+   "slug": "YANDEX",
+   "tools": 21,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "YNAB",
+   "page": "ynab",
+   "slug": "YNAB",
+   "tools": 34,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "YouTube",
+   "page": "youtube",
+   "slug": "YOUTUBE",
+   "tools": 69,
+   "triggers": 4,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zelt",
+   "page": "zelt",
+   "slug": "ZELT",
+   "tools": 163,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zendesk",
+   "page": "zendesk",
+   "slug": "ZENDESK",
+   "tools": 484,
+   "triggers": 2,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zeplin",
+   "page": "zeplin",
+   "slug": "ZEPLIN",
+   "tools": 24,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2",
+    "API_KEY"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zoho",
+   "page": "zoho",
+   "slug": "ZOHO",
+   "tools": 115,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zoho Analytics",
+   "page": "zoho_analytics",
+   "slug": "ZOHO_ANALYTICS",
+   "tools": 198,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Bigin",
+   "page": "zoho_bigin",
+   "slug": "ZOHO_BIGIN",
+   "tools": 54,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zoho Billing",
+   "page": "zoho_billing",
+   "slug": "ZOHO_BILLING",
+   "tools": 232,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Bookings",
+   "page": "zoho_bookings",
+   "slug": "ZOHO_BOOKINGS",
+   "tools": 27,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Books",
+   "page": "zoho_books",
+   "slug": "ZOHO_BOOKS",
+   "tools": 327,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zoho BugTracker",
+   "page": "zoho_bugtracker",
+   "slug": "ZOHO_BUGTRACKER",
+   "tools": 76,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Calendar",
+   "page": "zoho_calendar",
+   "slug": "ZOHO_CALENDAR",
+   "tools": 57,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Campaigns",
+   "page": "zoho_campaigns",
+   "slug": "ZOHO_CAMPAIGNS",
+   "tools": 39,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Cliq",
+   "page": "zoho_cliq",
+   "slug": "ZOHO_CLIQ",
+   "tools": 162,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Creator",
+   "page": "zoho_creator",
+   "slug": "ZOHO_CREATOR",
+   "tools": 25,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Desk",
+   "page": "zoho_desk",
+   "slug": "ZOHO_DESK",
+   "tools": 49,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zoho Expense",
+   "page": "zoho_expense",
+   "slug": "ZOHO_EXPENSE",
+   "tools": 147,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Forms",
+   "page": "zoho_forms",
+   "slug": "ZOHO_FORMS",
+   "tools": 11,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho FSM",
+   "page": "zoho_fsm",
+   "slug": "ZOHO_FSM",
+   "tools": 180,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Inventory",
+   "page": "zoho_inventory",
+   "slug": "ZOHO_INVENTORY",
+   "tools": 97,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zoho Invoice",
+   "page": "zoho_invoice",
+   "slug": "ZOHO_INVOICE",
+   "tools": 144,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zoho Mail",
+   "page": "zoho_mail",
+   "slug": "ZOHO_MAIL",
+   "tools": 51,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zoho Meeting",
+   "page": "zoho_meeting",
+   "slug": "ZOHO_MEETING",
+   "tools": 43,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho People",
+   "page": "zoho_people",
+   "slug": "ZOHO_PEOPLE",
+   "tools": 160,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Projects",
+   "page": "zoho_projects",
+   "slug": "ZOHO_PROJECTS",
+   "tools": 542,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Recruit",
+   "page": "zoho_recruit",
+   "slug": "ZOHO_RECRUIT",
+   "tools": 62,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho SalesIQ",
+   "page": "zoho_salesiq",
+   "slug": "ZOHO_SALESIQ",
+   "tools": 244,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Sheet",
+   "page": "zoho_sheet",
+   "slug": "ZOHO_SHEET",
+   "tools": 127,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho Sign",
+   "page": "zoho_sign",
+   "slug": "ZOHO_SIGN",
+   "tools": 43,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zoho Survey",
+   "page": "zoho_survey",
+   "slug": "ZOHO_SURVEY",
+   "tools": 2,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoho WorkDrive",
+   "page": "zoho_work_drive",
+   "slug": "ZOHO_WORK_DRIVE",
+   "tools": 220,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zoom",
+   "page": "zoom",
+   "slug": "ZOOM",
+   "tools": 113,
+   "triggers": 11,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": true
+  },
+  {
+   "name": "Zoom Team Chat",
+   "page": "zoom_chat",
+   "slug": "ZOOM_CHAT",
+   "tools": 44,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  },
+  {
+   "name": "Zoominfo",
+   "page": "zoominfo",
+   "slug": "ZOOMINFO",
+   "tools": 16,
+   "triggers": 0,
+   "auth": [
+    "OAUTH2"
+   ],
+   "managed": false
+  }
+ ]
+}

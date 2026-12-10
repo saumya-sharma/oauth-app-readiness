@@ -1,0 +1,72 @@
+{
+  "slug": "github",
+  "name": "GitHub",
+  "website": "https://github.com",
+  "category": "Developer tools",
+  "kind": "library",
+  "mode": "curated",
+  "checked_on": "2026-12-09",
+  "composio": { "slug": "GITHUB", "managed": true, "auth": ["OAUTH2"], "url": "https://docs.composio.dev/toolkits/github" },
+  "summary": "Self-serve. Any GitHub user or organisation can register an OAuth App in a few minutes and there is no review by GitHub. The main surprise is on the user side: organisations can block OAuth Apps until an owner approves them.",
+  "difficulty": { "level": 1, "label": "Easy", "reason": "No provider review, no business verification, no fee. Organisation approval is the only common blocker." },
+  "time": {
+    "hands_on": "15 to 30 minutes",
+    "approval_wait": "None from GitHub. Per-organisation owner approval can take anything from minutes to days, depending on the customer.",
+    "total": "Same day",
+    "ev": { "t": "uncertain", "note": "Hands-on time is our estimate from the number of form fields, not a timed run. GitHub does not publish a review step for OAuth Apps in the pages we read." }
+  },
+  "decide_first": [
+    { "text": "Composio already has a managed GitHub app, so you can prototype without registering anything. Register your own app when you want your name on the consent screen, your own scopes or your own rate limits.", "ev": { "t": "source", "s": ["c0"], "q": "Composio registers and maintains OAuth apps for popular toolkits such as GitHub, Gmail, and Slack. You don't register an OAuth app." } },
+    { "text": "Decide between an OAuth App and a GitHub App. GitHub Apps get fine-grained permissions, per-repository access and short-lived tokens. OAuth Apps are simpler but have lower rate limits that do not scale.", "ev": { "t": "source", "s": ["gh2"], "q": "GitHub Apps use fine-grained permissions, give the user more control over which repositories the app can access, and use short-lived installation access tokens." } },
+    { "text": "Moving users later means they reconnect once, so if you expect volume, switch to your own app early.", "ev": { "t": "source", "s": ["c0"], "q": "Managed connections keep working until you move them, and users reconnect once when you do, so an earlier move means fewer people to reconnect." } }
+  ],
+  "steps": [
+    { "title": "Pick the owner account", "detail": "Sign in with the account that should own the app. Register it under an organisation if a team needs to manage it.", "who": "you", "ev": { "t": "source", "s": ["c1"], "q": "To keep the app with a team, register it under an organization you can manage apps for." } },
+    { "title": "Open the registration form", "detail": "Settings, then Developer settings, then OAuth Apps, then New OAuth App.", "who": "you", "ev": { "t": "tested", "s": ["t1"], "note": "Opening https://github.com/settings/applications/new without a session redirects to github.com/login, so a signed-in GitHub account is required." } },
+    { "title": "Fill in name, homepage and callback URL", "detail": "Use a name users will recognise. Set the callback to your redirect URI (for Composio: https://backend.composio.dev/api/v1/auth-apps/add). You can add up to 10 callback URLs.", "who": "agent", "ev": { "t": "source", "s": ["gh1"], "q": "You can enter up to 10 callback URLs." } },
+    { "title": "Copy the client ID and generate a secret", "detail": "The client secret is shown once. Put it straight into your secrets manager or the Composio auth config.", "who": "you", "ev": { "t": "source", "s": ["c1"], "q": "GitHub shows it only once." } },
+    { "title": "Trim the scopes", "detail": "Composio's default config asks for repo, user, gist, notifications, project, workflow and codespace. Request only what your tools call.", "who": "agent", "ev": { "t": "source", "s": ["c1"], "q": "The default auth config requests repo, user, gist, notifications, project, workflow, and codespace." } },
+    { "title": "Test with a personal account and an organisation", "detail": "Connect once with a personal account and once with an account in an organisation that has OAuth App restrictions on.", "who": "you", "ev": { "t": "source", "s": ["gh3"], "q": "When you create a new organization, OAuth app access restrictions are enabled by default." } }
+  ],
+  "requirements": [
+    { "text": "A GitHub account (personal or organisation owner).", "ev": { "t": "tested", "s": ["t1"], "note": "Sign-in wall reached on the registration URL." } },
+    { "text": "A public homepage URL and a callback URL. Everything in the form is public, so no secrets or internal URLs.", "ev": { "t": "source", "s": ["gh1"], "q": "Only use information in your OAuth app that you consider public." } }
+  ],
+  "gotchas": [
+    { "text": "New organisations block unapproved OAuth Apps from private resources by default. Users can still authorise for their personal account, but org data stays invisible until an owner approves.", "ev": { "t": "source", "s": ["gh3"], "q": "API access to private organization resources is not available for unapproved OAuth apps." } },
+    { "text": "An owner can have at most 100 OAuth Apps.", "ev": { "t": "source", "s": ["gh1"], "q": "A user or organization can own up to 100 OAuth apps." } },
+    { "text": "GitHub has no OpenID discovery document at the usual path, so generic OAuth libraries that rely on discovery need manual endpoint config.", "ev": { "t": "tested", "s": ["t2"], "note": "https://github.com/.well-known/openid-configuration and /.well-known/oauth-authorization-server both returned 404 on 9 Dec 2026." } }
+  ],
+  "agent_can": [
+    "Fill in the app name, homepage and callback values and tell you exactly what to paste where.",
+    "Work out the minimum scopes from the tools your agent calls.",
+    "Spot the organisation-approval case from API errors and draft the message to the org owner."
+  ],
+  "you_must": [
+    "Sign in to GitHub and click Register application.",
+    "Generate and store the client secret.",
+    "Get organisation owners to approve the app where restrictions are on."
+  ],
+  "blockers": [
+    { "blocker": "Users connect but org repositories are missing", "fix": "Ask an organisation owner to approve the app under the organisation's third-party access settings, or move to a GitHub App that the org installs.", "ev": { "t": "source", "s": ["gh3", "c1"], "q": "an organization owner may need to approve the app before it can reach the organization's private resources." } }
+  ],
+  "checklist": [
+    "Choose OAuth App or GitHub App",
+    "Register the app under the right owner",
+    "Add the exact callback URL",
+    "Store the client secret",
+    "Trim scopes to what you use",
+    "Test with an org that has OAuth App restrictions on"
+  ],
+  "sources": [
+    { "id": "c0", "url": "https://docs.composio.dev/docs/authentication/custom-app-vs-managed-app.md", "title": "Composio: Managed vs custom auth" },
+    { "id": "c1", "url": "https://docs.composio.dev/toolkits/github.md", "title": "Composio: GitHub toolkit, custom OAuth setup" },
+    { "id": "gh1", "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app", "title": "GitHub Docs: Creating an OAuth app" },
+    { "id": "gh2", "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps", "title": "GitHub Docs: Differences between GitHub Apps and OAuth apps" },
+    { "id": "gh3", "url": "https://docs.github.com/en/organizations/managing-oauth-access-to-your-organizations-data/about-oauth-app-access-restrictions", "title": "GitHub Docs: About OAuth app access restrictions" }
+  ],
+  "tests": [
+    { "id": "t1", "what": "Opened the OAuth App registration URL with no session", "result": "Redirected to https://github.com/login?return_to=...settings/applications/new" },
+    { "id": "t2", "what": "Requested OpenID and OAuth discovery documents on github.com", "result": "Both returned HTTP 404" }
+  ]
+}

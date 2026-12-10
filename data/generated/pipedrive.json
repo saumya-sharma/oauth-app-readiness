@@ -1,0 +1,593 @@
+{
+ "slug": "pipedrive",
+ "name": "Pipedrive",
+ "website": "https://www.pipedrive.com/",
+ "kind": "generated",
+ "query": "Pipedrive",
+ "generated_at": "2026-12-09T05:27:44.862Z",
+ "composio": {
+  "slug": "PIPEDRIVE",
+  "managed": false,
+  "auth": [
+   "OAUTH2",
+   "API_KEY"
+  ],
+  "url": "https://docs.composio.dev/toolkits/pipedrive"
+ },
+ "signals": {
+  "register": [
+   "S1",
+   "S2",
+   "S6",
+   "S7",
+   "S8",
+   "S10"
+  ],
+  "scopes": [
+   "S1",
+   "S2",
+   "S4",
+   "S6",
+   "S7",
+   "S8",
+   "S9",
+   "S10"
+  ],
+  "admin": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S8"
+  ],
+  "review": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S8",
+   "S9",
+   "S10"
+  ],
+  "redirect": [
+   "S1",
+   "S2"
+  ],
+  "business": [
+   "S2",
+   "S4"
+  ],
+  "tokens": [
+   "S2",
+   "S4",
+   "S8",
+   "S9"
+  ],
+  "cost": [
+   "S6",
+   "S8"
+  ]
+ },
+ "heuristic": {
+  "level": 4,
+  "why": [
+   "review, verification or marketplace language found",
+   "business, legal or domain requirements found",
+   "pricing, partner or paid plan language found"
+  ],
+  "note": "Keyword signals only. A statement about review may describe an optional step."
+ },
+ "tests": [
+  {
+   "id": "T1",
+   "what": "Fetched https://oauth.pipedrive.com/.well-known/oauth-authorization-server",
+   "result": "discovery document found. Authorisation endpoint https://oauth.pipedrive.com/oauth/authorize; token endpoint https://oauth.pipedrive.com/oauth/token; PKCE methods S256, plain; 16 scopes listed",
+   "ok": true,
+   "kind": "discovery",
+   "url": "https://oauth.pipedrive.com/.well-known/oauth-authorization-server"
+  },
+  {
+   "id": "T2",
+   "what": "Opened https://developers.pipedrive.com/tutorials/ with no session",
+   "result": "HTTP 200, no redirect to sign-in seen (the page may handle sign-in in the browser)",
+   "ok": true,
+   "kind": "console",
+   "url": "https://developers.pipedrive.com/tutorials/"
+  }
+ ],
+ "log": [
+  {
+   "t": 0,
+   "msg": "Input read as an app name: Pipedrive"
+  },
+  {
+   "t": 0,
+   "msg": "Found in Composio's OAuth toolkit catalogue: Pipedrive (PIPEDRIVE). Composio-managed OAuth app: no."
+  },
+  {
+   "t": 1633,
+   "msg": "Read Composio's Pipedrive toolkit page (4053 characters before the tool list)."
+  },
+  {
+   "t": 1887,
+   "msg": "Provider website: https://www.pipedrive.com/ (via Wikidata Q24054211 (Pipedrive))."
+  },
+  {
+   "t": 1888,
+   "msg": "Probing OAuth and OpenID discovery documents on likely auth hosts."
+  },
+  {
+   "t": 2108,
+   "msg": "Test T1: Fetched https://oauth.pipedrive.com/.well-known/oauth-authorization-server: discovery document found. Authorisation endpoint https://oauth.pipedrive.com/oauth/authorize; token endpoint https://oauth.pipedrive.com/oauth/token; PKCE methods S256, plain; 16 scopes listed"
+  },
+  {
+   "t": 2108,
+   "msg": "Looking for developer documentation on 20 candidate locations."
+  },
+  {
+   "t": 2552,
+   "msg": "Developer pages found: https://developers.pipedrive.com/, https://developers.pipedrive.com/tutorials/add-activity-pipedrive-api, https://pipedrive.readme.io/docs/implementing-messaging-app-extension, https://pipedrive.readme.io/docs/campaigns-in-pipedrive-api"
+  },
+  {
+   "t": 2725,
+   "msg": "Read https://pipedrive.readme.io/llms.txt (68 doc links)."
+  },
+  {
+   "t": 2726,
+   "msg": "Reading the 6 most relevant doc pages."
+  },
+  {
+   "t": 2979,
+   "msg": "Read https://pipedrive.readme.io/docs/marketplace-oauth-authorization (HTTP 200)."
+  },
+  {
+   "t": 2979,
+   "msg": "Read https://pipedrive.readme.io/docs/marketplace-oauth-authorization-state-parameter (HTTP 200)."
+  },
+  {
+   "t": 2979,
+   "msg": "Read https://pipedrive.readme.io/docs/marketplace-oauth-authorization.md (HTTP 200)."
+  },
+  {
+   "t": 2979,
+   "msg": "Read https://pipedrive.readme.io/docs/marketplace-oauth-authorization-state-parameter.md (HTTP 200)."
+  },
+  {
+   "t": 2979,
+   "msg": "Read https://pipedrive.readme.io/docs/marketplace-scopes-and-permissions-explanations (HTTP 200)."
+  },
+  {
+   "t": 2979,
+   "msg": "Read https://pipedrive.readme.io/docs/marketplace-scopes-and-permissions-explanations.md (HTTP 200)."
+  },
+  {
+   "t": 2981,
+   "msg": "Following 4 more links found on those pages."
+  },
+  {
+   "t": 3267,
+   "msg": "Read https://pipedrive.readme.io/docs/marketplace-oauth-api (HTTP 200)."
+  },
+  {
+   "t": 3267,
+   "msg": "Read https://pipedrive.readme.io/docs/marketplace-oauth-and-api-proxy-status-codes (HTTP 200)."
+  },
+  {
+   "t": 3268,
+   "msg": "Read https://pipedrive.readme.io/docs/marketplace-oauth-api.md (HTTP 200)."
+  },
+  {
+   "t": 3268,
+   "msg": "Read https://pipedrive.readme.io/docs/marketplace-oauth-and-api-proxy-status-codes.md (HTTP 200)."
+  },
+  {
+   "t": 3532,
+   "msg": "Test T2: Opened https://developers.pipedrive.com/tutorials/ with no session: HTTP 200, no redirect to sign-in seen (the page may handle sign-in in the browser)"
+  },
+  {
+   "t": 3535,
+   "msg": "Extracted 61 OAuth-related statements from 11 sources."
+  },
+  {
+   "t": 3535,
+   "msg": "Writing the guide with a language model (groq, openai/gpt-oss-120b). Only the excerpts above are given to it."
+  },
+  {
+   "t": 9173,
+   "msg": "Context check by a second model pass: 10 claims read against the text around their quotes, 0 downgraded, 2 flagged as partly supported."
+  },
+  {
+   "t": 9173,
+   "msg": "Checked quotes: 12 found on the cited pages, 7 downgraded to uncertain."
+  }
+ ],
+ "summary": "Pipedrive requires a public OAuth app registered in its Marketplace before any user can authorise it. The app must pass Pipedrive’s review and be approved, after which the standard OAuth 2.0 authorisation code flow can be used. Testing can be done with a private app, but production connections need the approved public app.",
+ "difficulty": {
+  "level": 4,
+  "label": "high",
+  "reason": "App must be reviewed and approved by Pipedrive; admin scope may need special handling; marketplace registration is mandatory."
+ },
+ "time": {
+  "hands_on": "2 to 4 hours",
+  "approval_wait": "unknown",
+  "total": "2 to 5 days",
+  "ev": {
+   "t": "uncertain",
+   "note": "Time figures are the model's estimate from the excerpts, not a provider statement."
+  }
+ },
+ "decide_first": [
+  {
+   "text": "Choose whether to use a managed Pipedrive OAuth app or create your own public app in the Marketplace",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Use your own Pipedrive OAuth app when the managed app isn't available to your users",
+    "verified": true
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Register the app in the Pipedrive Marketplace",
+   "detail": "Create a new public app, give it a unique name, set redirect URI and select required scopes",
+   "who": "you",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S10"
+    ],
+    "q": "Register your app in Developer Hub to get the client_id and client_secret and choose relevant scopes",
+    "note": "The cited quote was not found on S10, so this is unverified."
+   }
+  },
+  {
+   "title": "Submit the app for review",
+   "detail": "After registration, submit the app for Pipedrive’s verification; wait for approval before any external user can install",
+   "who": "provider",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "A Public app ... must be approved by Pipedrive before others can use it",
+    "verified": true
+   }
+  },
+  {
+   "title": "Implement the OAuth authorisation code flow",
+   "detail": "Redirect the user to https://oauth.pipedrive.com/oauth/authorize with client_id, redirect_uri and a state parameter; exchange the code for tokens at https://oauth.pipedrive.com/oauth/token",
+   "who": "agent",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "redirect the customer’s web browser to make a request to the OAuth server’s /authorize endpoint",
+    "verified": true,
+    "partial": "Passage covers redirect step but not token exchange"
+   }
+  },
+  {
+   "title": "Store and refresh tokens",
+   "detail": "Save access_token, refresh_token and expiry; use refresh_token to obtain new access tokens when needed",
+   "who": "agent",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S9"
+    ],
+    "q": "expires_in 3600, refresh_token",
+    "note": "The cited quote was not found on S9, so this is unverified."
+   }
+  },
+  {
+   "title": "Handle admin-scope requirements",
+   "detail": "If your app requests admin scope, ensure the installing user has admin rights or provide fallback for non-admin users",
+   "who": "you",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S6"
+    ],
+    "q": "admin scope requires the user who is installing an app to have admin rights",
+    "note": "The cited quote was not found on S6, so this is unverified."
+   }
+  },
+  {
+   "title": "Test the integration in a private workspace",
+   "detail": "Use a personal Pipedrive account and a private OAuth app to verify the flow before submitting for review",
+   "who": "you",
+   "ev": {
+    "t": "tested",
+    "s": [
+     "T2"
+    ],
+    "note": "developers page loads without sign-in redirect, suitable for testing"
+   }
+  }
+ ],
+ "requirements": [
+  {
+   "text": "A Pipedrive developer account to access the Marketplace registration portal",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S10"
+    ],
+    "q": "Register your app in Developer Hub",
+    "verified": true
+   }
+  },
+  {
+   "text": "Unique app name and valid redirect URI",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S10"
+    ],
+    "q": "choose a unique name across Pipedrive",
+    "note": "The cited quote was not found on S10, so this is unverified."
+   }
+  },
+  {
+   "text": "Selection of appropriate scopes for required data",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S6"
+    ],
+    "q": "determine what kind of user‑related data you need access to",
+    "verified": true
+   }
+  },
+  {
+   "text": "State parameter in the authorisation request for CSRF protection",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S3"
+    ],
+    "q": "strongly recommend using a state parameter",
+    "verified": true
+   }
+  },
+  {
+   "text": "Compliance with Pipedrive’s review guidelines (branding, privacy, terms)",
+   "ev": {
+    "t": "uncertain",
+    "note": "review criteria are not detailed in the excerpts"
+   }
+  }
+ ],
+ "gotchas": [
+  {
+   "text": "App not found error appears if the app is not approved or not available to the user",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Pipedrive usually shows \"App not found\" when the OAuth app used for the connection is not approved",
+    "verified": true
+   }
+  },
+  {
+   "text": "Admin scope cannot be installed by non-admin users; handle gracefully",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S6"
+    ],
+    "q": "admin scope requires the user who is installing an app to have admin rights",
+    "note": "The cited quote was not found on S6, so this is unverified."
+   }
+  },
+  {
+   "text": "Tokens expire after one hour; refresh token must be used",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S9"
+    ],
+    "q": "expires_in 3600, refresh_token",
+    "note": "The cited quote was not found on S9, so this is unverified."
+   }
+  },
+  {
+   "text": "Marketplace registration is mandatory for any public app; private apps cannot be used by other users",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S8"
+    ],
+    "q": "app must be registered in the Pipedrive Marketplace as this is where the app installation process starts",
+    "note": "The cited quote was not found on S8, so this is unverified."
+   }
+  },
+  {
+   "text": "State parameter is optional but strongly recommended for security",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S5"
+    ],
+    "q": "strongly recommend using a state parameter",
+    "verified": true,
+    "partial": "Passage recommends state but does not state it is optional"
+   }
+  },
+  {
+   "text": "No public managed OAuth app is provided by Composio, so you must create your own",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Use your own Pipedrive OAuth app when the managed app isn't available",
+    "verified": true
+   }
+  },
+  {
+   "text": "Approval wait time is not disclosed; plan for an unknown delay",
+   "ev": {
+    "t": "uncertain",
+    "note": "no excerpt gives a timeline for review"
+   }
+  },
+  {
+   "text": "If the app requests admin scope, non-admin installers will still see the consent screen but may lack required permissions",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S6"
+    ],
+    "q": "your app will need to be able to handle users without admin rights installing the app",
+    "verified": true
+   }
+  }
+ ],
+ "agent_can": [
+  "Implement the OAuth authorisation code flow",
+  "Store and refresh tokens"
+ ],
+ "you_must": [
+  "Register the app in the Pipedrive Marketplace",
+  "Handle admin-scope requirements",
+  "Test the integration in a private workspace"
+ ],
+ "blockers": [
+  {
+   "blocker": "App review and approval by Pipedrive",
+   "fix": "Submit the app in the Marketplace and wait for verification",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "must be approved by Pipedrive before others can use it",
+    "verified": true
+   }
+  },
+  {
+   "blocker": "Missing admin rights for required admin scope",
+   "fix": "Either avoid admin scope or ensure installing user is an admin",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S6"
+    ],
+    "q": "admin scope requires the user ... to have admin rights",
+    "verified": true
+   }
+  }
+ ],
+ "checklist": [
+  "Register the app in the Pipedrive Marketplace",
+  "Submit the app for review",
+  "Implement the OAuth authorisation code flow",
+  "Store and refresh tokens",
+  "Handle admin-scope requirements",
+  "Test the integration in a private workspace"
+ ],
+ "model": "openai/gpt-oss-120b",
+ "mode": "llm",
+ "verification_context": {
+  "checked": 10,
+  "downgraded": 0,
+  "partial": 2,
+  "model": "openai/gpt-oss-20b"
+ },
+ "verification": {
+  "quotes_verified": 12,
+  "downgraded": 7
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "url": "https://docs.composio.dev/toolkits/pipedrive.md",
+   "title": "Pipedrive",
+   "status": 200,
+   "kind": "composio"
+  },
+  {
+   "id": "S2",
+   "url": "https://pipedrive.readme.io/docs/marketplace-oauth-authorization",
+   "title": "OAuth authorization",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S3",
+   "url": "https://pipedrive.readme.io/docs/marketplace-oauth-authorization-state-parameter",
+   "title": "State parameter",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S4",
+   "url": "https://pipedrive.readme.io/docs/marketplace-oauth-authorization.md",
+   "title": "OAuth authorization",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S5",
+   "url": "https://pipedrive.readme.io/docs/marketplace-oauth-authorization-state-parameter.md",
+   "title": "State parameter",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S6",
+   "url": "https://pipedrive.readme.io/docs/marketplace-scopes-and-permissions-explanations",
+   "title": "Scopes and permission explanations",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S7",
+   "url": "https://pipedrive.readme.io/docs/marketplace-scopes-and-permissions-explanations.md",
+   "title": "Scopes and permission explanations",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S8",
+   "url": "https://pipedrive.readme.io/docs/marketplace-oauth-api",
+   "title": "OAuth 2.0 overview",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S9",
+   "url": "https://pipedrive.readme.io/docs/marketplace-oauth-and-api-proxy-status-codes",
+   "title": "OAuth status codes",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S10",
+   "url": "https://pipedrive.readme.io/docs/marketplace-oauth-api.md",
+   "title": "OAuth 2.0 overview",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S11",
+   "url": "https://pipedrive.readme.io/docs/marketplace-oauth-and-api-proxy-status-codes.md",
+   "title": "OAuth status codes",
+   "status": 200,
+   "kind": "provider"
+  }
+ ],
+ "duration_ms": 9173
+}

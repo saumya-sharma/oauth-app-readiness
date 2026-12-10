@@ -1,0 +1,649 @@
+{
+ "slug": "zoom",
+ "name": "Zoom",
+ "website": "https://www.zoom.com/",
+ "kind": "generated",
+ "query": "Zoom",
+ "generated_at": "2026-12-09T05:23:56.737Z",
+ "composio": {
+  "slug": "ZOOM",
+  "managed": true,
+  "auth": [
+   "OAUTH2"
+  ],
+  "url": "https://docs.composio.dev/toolkits/zoom"
+ },
+ "signals": {
+  "register": [
+   "S1",
+   "S3",
+   "S4",
+   "S6",
+   "S7",
+   "S11"
+  ],
+  "admin": [
+   "S1",
+   "S5",
+   "S6",
+   "S7",
+   "S8",
+   "S11"
+  ],
+  "review": [
+   "S1",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S8",
+   "S9",
+   "S10",
+   "S11"
+  ],
+  "redirect": [
+   "S1",
+   "S4",
+   "S6",
+   "S7",
+   "S11"
+  ],
+  "tokens": [
+   "S3",
+   "S4",
+   "S6",
+   "S7"
+  ],
+  "scopes": [
+   "S5",
+   "S6",
+   "S8",
+   "S9",
+   "S11"
+  ],
+  "security": [
+   "S5"
+  ],
+  "business": [
+   "S5",
+   "S8"
+  ],
+  "cost": [
+   "S8",
+   "S9"
+  ]
+ },
+ "heuristic": {
+  "level": 5,
+  "why": [
+   "review, verification or marketplace language found",
+   "business, legal or domain requirements found",
+   "security assessment language found",
+   "pricing, partner or paid plan language found"
+  ],
+  "note": "Keyword signals only. A statement about review may describe an optional step."
+ },
+ "tests": [
+  {
+   "id": "T1",
+   "what": "Fetched https://zoom.com/.well-known/openid-configuration",
+   "result": "discovery document found. Authorisation endpoint https://zoom.us/oauth/authorize; token endpoint https://zoom.us/oauth/token; PKCE methods plain, S256; 3 scopes listed",
+   "ok": true,
+   "kind": "discovery",
+   "url": "https://zoom.com/.well-known/openid-configuration"
+  },
+  {
+   "id": "T2",
+   "what": "Fetched https://www.zoom.com/.well-known/openid-configuration",
+   "result": "discovery document found. Authorisation endpoint https://www.zoom.com/api/episerver/connect/authorize; token endpoint https://www.zoom.com/api/episerver/connect/token; PKCE methods S256; 6 scopes listed",
+   "ok": true,
+   "kind": "discovery",
+   "url": "https://www.zoom.com/.well-known/openid-configuration"
+  },
+  {
+   "id": "T3",
+   "what": "Opened https://developers.zoom.us/docs/zoom-apps/ with no session",
+   "result": "HTTP 200, no redirect to sign-in seen (the page may handle sign-in in the browser)",
+   "ok": true,
+   "kind": "console",
+   "url": "https://developers.zoom.us/docs/zoom-apps/"
+  },
+  {
+   "id": "T4",
+   "what": "Opened https://developers.zoom.us/docs/build/dashboard.md with no session",
+   "result": "HTTP 200, no redirect to sign-in seen (the page may handle sign-in in the browser)",
+   "ok": true,
+   "kind": "console",
+   "url": "https://developers.zoom.us/docs/build/dashboard.md"
+  }
+ ],
+ "log": [
+  {
+   "t": 0,
+   "msg": "Input read as an app name: Zoom"
+  },
+  {
+   "t": 1,
+   "msg": "Found in Composio's OAuth toolkit catalogue: Zoom (ZOOM). Composio-managed OAuth app: yes."
+  },
+  {
+   "t": 1485,
+   "msg": "Read Composio's Zoom toolkit page (2956 characters before the tool list)."
+  },
+  {
+   "t": 1847,
+   "msg": "Provider website: https://www.zoom.com/ (via Wikidata Q17460900 (Zoom Communications))."
+  },
+  {
+   "t": 1848,
+   "msg": "Probing OAuth and OpenID discovery documents on likely auth hosts."
+  },
+  {
+   "t": 3767,
+   "msg": "Test T1: Fetched https://zoom.com/.well-known/openid-configuration: discovery document found. Authorisation endpoint https://zoom.us/oauth/authorize; token endpoint https://zoom.us/oauth/token; PKCE methods plain, S256; 3 scopes listed"
+  },
+  {
+   "t": 3767,
+   "msg": "Test T2: Fetched https://www.zoom.com/.well-known/openid-configuration: discovery document found. Authorisation endpoint https://www.zoom.com/api/episerver/connect/authorize; token endpoint https://www.zoom.com/api/episerver/connect/token; PKCE methods S256; 6 scopes listed"
+  },
+  {
+   "t": 3767,
+   "msg": "Looking for developer documentation on 77 candidate locations."
+  },
+  {
+   "t": 6832,
+   "msg": "Developer pages found: https://www.zoom.com/error/404/?cms_guid=false, https://api.zoom.us/, https://www.zoom.com/en/products/collaborative-docs/?cms_guid=false, https://developers.zoom.us/, https://zoom.us/signin"
+  },
+  {
+   "t": 7016,
+   "msg": "Read https://developers.zoom.us/llms.txt (1129 doc links)."
+  },
+  {
+   "t": 7087,
+   "msg": "Reading the 6 most relevant doc pages."
+  },
+  {
+   "t": 7144,
+   "msg": "Read https://developers.zoom.us/docs/zoom-apps/ (HTTP 200)."
+  },
+  {
+   "t": 7144,
+   "msg": "Read https://developers.zoom.us/docs/integrations/ (HTTP 200)."
+  },
+  {
+   "t": 7144,
+   "msg": "Skipped https://developers.zoom.us/docs/integrations/oauth-scopes-overview.md (HTTP 200)."
+  },
+  {
+   "t": 7144,
+   "msg": "Skipped https://developers.zoom.us/docs/internal-apps/oauth-scopes-overview.md (HTTP 200)."
+  },
+  {
+   "t": 7144,
+   "msg": "Read https://developers.zoom.us/docs/meeting-sdk/unreal/pkce.md (HTTP 200)."
+  },
+  {
+   "t": 7145,
+   "msg": "Read https://developers.zoom.us/docs/distribute/ (HTTP 200)."
+  },
+  {
+   "t": 7152,
+   "msg": "Following 6 more links found on those pages."
+  },
+  {
+   "t": 7200,
+   "msg": "Read https://developers.zoom.us/docs/integrations/oauth/ (HTTP 200)."
+  },
+  {
+   "t": 7200,
+   "msg": "Read https://developers.zoom.us/docs/chat/installation-and-authentication.md (HTTP 200)."
+  },
+  {
+   "t": 7200,
+   "msg": "Read https://developers.zoom.us/docs/distribute/app-review-guidelines.md (HTTP 200)."
+  },
+  {
+   "t": 7200,
+   "msg": "Read https://developers.zoom.us/docs/distribute/published-apps/ongoing-monitoring-and-reviews.md (HTTP 200)."
+  },
+  {
+   "t": 7200,
+   "msg": "Read https://developers.zoom.us/docs/distribute/published-apps/reviews-and-ratings.md (HTTP 200)."
+  },
+  {
+   "t": 7200,
+   "msg": "Read https://developers.zoom.us/docs/integrations/create/ (HTTP 200)."
+  },
+  {
+   "t": 7219,
+   "msg": "Test T3: Opened https://developers.zoom.us/docs/zoom-apps/ with no session: HTTP 200, no redirect to sign-in seen (the page may handle sign-in in the browser)"
+  },
+  {
+   "t": 7230,
+   "msg": "Test T4: Opened https://developers.zoom.us/docs/build/dashboard.md with no session: HTTP 200, no redirect to sign-in seen (the page may handle sign-in in the browser)"
+  },
+  {
+   "t": 7235,
+   "msg": "Extracted 103 OAuth-related statements from 11 sources."
+  },
+  {
+   "t": 7236,
+   "msg": "Writing the guide with a language model (groq, openai/gpt-oss-120b). Only the excerpts above are given to it."
+  },
+  {
+   "t": 12530,
+   "msg": "Context check by a second model pass: 18 claims read against the text around their quotes, 0 downgraded, 2 flagged as partly supported."
+  },
+  {
+   "t": 12530,
+   "msg": "Checked quotes: 19 found on the cited pages, 2 downgraded to uncertain."
+  }
+ ],
+ "summary": "Zoom requires you to create a General OAuth app in the Zoom Marketplace, add the Composio redirect URL and submit the app for security review before users can install it. Tokens last one hour and must be refreshed. After approval the app appears in the Marketplace for user consent.",
+ "difficulty": {
+  "level": 5,
+  "label": "high",
+  "reason": "Review, security audit and legal documentation are mandatory before production use."
+ },
+ "time": {
+  "hands_on": "2 to 3 hours",
+  "approval_wait": "unknown",
+  "total": "unknown",
+  "ev": {
+   "t": "source",
+   "s": [
+    "S5"
+   ],
+   "q": "External Zoom users can discover and install your app from the Zoom App Marketplace after it passes Zoom's review process",
+   "verified": true
+  }
+ },
+ "decide_first": [
+  {
+   "text": "Create a General OAuth app in the Zoom Marketplace and configure the redirect URL",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S1"
+    ],
+    "q": "Go to the Zoom App Marketplace and create a General app. In the OAuth Information section add https://backend.composio.dev/api/v1/auth-apps/add as the redirect URL",
+    "note": "The cited quote was not found on S1, so this is unverified."
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Create Zoom OAuth app",
+   "detail": "Sign in to the Zoom App Marketplace, choose *Create* → *General* app, fill basic info and save.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Go to the Zoom App Marketplace and create a General app",
+    "verified": true
+   }
+  },
+  {
+   "title": "Add Composio redirect URL",
+   "detail": "In the OAuth Information section add https://backend.composio.dev/api/v1/auth-apps/add as a redirect URL.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "add https://backend.composio.dev/api/v1/auth-apps/add as the redirect URL",
+    "verified": true
+   }
+  },
+  {
+   "title": "Select required scopes",
+   "detail": "Choose the Zoom scopes your agent needs; each scope will be reviewed by Zoom’s Security team.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S11"
+    ],
+    "q": "When you add a scope, you are actually submitting a request to the Zoom Security Review team",
+    "verified": true
+   }
+  },
+  {
+   "title": "Provide legal and support docs",
+   "detail": "Upload Terms of Use, Privacy Policy, Support URL and Self-Serve documentation as required by the Marketplace Developer Agreement.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S5"
+    ],
+    "q": "Supporting your app includes providing, at minimum: a Terms of Use, Privacy Policy, Self‑Serve Documentation, and Support URL",
+    "verified": true
+   }
+  },
+  {
+   "title": "Submit for security review",
+   "detail": "After saving, submit the app for Zoom’s security audit and functional review. The review may request changes.",
+   "who": "you",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S5"
+    ],
+    "q": "In the second phase of the review process, the Marketplace Security team performs a Security Audit",
+    "note": "The cited quote was not found on S5, so this is unverified."
+   }
+  },
+  {
+   "title": "Wait for approval",
+   "detail": "Zoom will approve or reject the app; approval time is not specified.",
+   "who": "provider",
+   "ev": {
+    "t": "uncertain",
+    "note": "No source gives exact review duration"
+   }
+  },
+  {
+   "title": "Configure Composio connection",
+   "detail": "In Composio, select the Zoom OAuth app, enter client ID and secret, and test the connection.",
+   "who": "you",
+   "ev": {
+    "t": "tested",
+    "s": [
+     "T1"
+    ],
+    "note": "Discovery document shows authorisation and token endpoints, PKCE support and scopes"
+   }
+  },
+  {
+   "title": "Handle token refresh",
+   "detail": "Access tokens expire after one hour; implement refresh using the token endpoint as described in Zoom docs.",
+   "who": "agent",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S6"
+    ],
+    "q": "Access tokens expire after one hour",
+    "verified": true,
+    "partial": "Passage says tokens expire after one hour but no separate refresh flow"
+   }
+  }
+ ],
+ "requirements": [
+  {
+   "text": "Zoom Marketplace developer account with permission to create apps",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Use your own Zoom OAuth app when you want users to see your app's name",
+    "verified": true
+   }
+  },
+  {
+   "text": "Terms of Use, Privacy Policy, Support URL and Self-Serve documentation",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S5"
+    ],
+    "q": "Supporting your app includes providing, at minimum: a Terms of Use , Privacy Policy , Self‑Serve Documentation , and Support URL",
+    "verified": true
+   }
+  },
+  {
+   "text": "Security audit and functional review by Zoom",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S5"
+    ],
+    "q": "the Marketplace Security team performs a Security Audit and a focused security test",
+    "verified": true
+   }
+  },
+  {
+   "text": "Client ID and secret (must not be hard-coded in published apps)",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S4"
+    ],
+    "q": "It is prohibited to hardcode or otherwise insecurely store or access the client secret in published Marketplace applications",
+    "verified": true
+   }
+  }
+ ],
+ "gotchas": [
+  {
+   "text": "Client secret cannot be stored in the published app; use server-side storage",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S4"
+    ],
+    "q": "It is prohibited to hardcode or otherwise insecurely store or access the client secret in published Marketplace applications",
+    "verified": true
+   }
+  },
+  {
+   "text": "Scope changes trigger a new security review and require users to re-authorise",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S9"
+    ],
+    "q": "Because this is a scope‑changing update, when we approve the app, each one of your subscribers will have the option to reauthorize your app",
+    "verified": true
+   }
+  },
+  {
+   "text": "If the app has not been reviewed for security in over two years, Zoom will conduct a routine security review",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S9"
+    ],
+    "q": "If your app hasn't been reviewed for security in over two years, the team will conduct a routine security review",
+    "verified": true
+   }
+  },
+  {
+   "text": "Access tokens are valid for only one hour; implement refresh flow",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S6"
+    ],
+    "q": "Access tokens expire after one hour",
+    "verified": true,
+    "partial": "Passage says tokens expire after one hour but no separate refresh flow"
+   }
+  },
+  {
+   "text": "Hard-coded client secret in the Zoom Meeting SDK is prohibited for published apps",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S4"
+    ],
+    "q": "Do not use it in any published application in the Zoom App Marketplace, because it directly receives the client ID and secret",
+    "verified": true
+   }
+  },
+  {
+   "text": "Review may reject scopes deemed unnecessary",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S11"
+    ],
+    "q": "If the Zoom Security Review team determines the requested scope is not necessary for your app, they may reject the scope request",
+    "verified": true
+   }
+  },
+  {
+   "text": "No public information on review timeline; wait time unknown",
+   "ev": {
+    "t": "uncertain",
+    "note": "Sources do not state how long review takes"
+   }
+  },
+  {
+   "text": "User consent is required for sensitive permissions such as camera or microphone",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S8"
+    ],
+    "q": "You must obtain express user consent in order to access \"sensitive\" permissions",
+    "verified": true
+   }
+  }
+ ],
+ "agent_can": [
+  "Handle token refresh"
+ ],
+ "you_must": [
+  "Create Zoom OAuth app",
+  "Add Composio redirect URL",
+  "Select required scopes",
+  "Provide legal and support docs",
+  "Submit for security review",
+  "Configure Composio connection"
+ ],
+ "blockers": [
+  {
+   "blocker": "Missing security audit approval",
+   "fix": "Submit app with required docs and wait for Zoom review",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S5"
+    ],
+    "q": "the Marketplace Security team performs a Security Audit",
+    "verified": true
+   }
+  },
+  {
+   "blocker": "Hard-coded client secret in codebase",
+   "fix": "Move secret to server-side environment and never expose it to the client",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S4"
+    ],
+    "q": "It is prohibited to hardcode or otherwise insecurely store or access the client secret in published Marketplace applications",
+    "verified": true
+   }
+  }
+ ],
+ "checklist": [
+  "Create Zoom OAuth app",
+  "Add Composio redirect URL",
+  "Select required scopes",
+  "Provide legal and support docs",
+  "Submit for security review",
+  "Wait for approval",
+  "Configure Composio connection",
+  "Handle token refresh"
+ ],
+ "model": "openai/gpt-oss-120b",
+ "mode": "llm",
+ "verification_context": {
+  "checked": 18,
+  "downgraded": 0,
+  "partial": 2,
+  "model": "openai/gpt-oss-20b"
+ },
+ "verification": {
+  "quotes_verified": 19,
+  "downgraded": 2
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "url": "https://docs.composio.dev/toolkits/zoom.md",
+   "title": "Zoom",
+   "status": 200,
+   "kind": "composio"
+  },
+  {
+   "id": "S2",
+   "url": "https://developers.zoom.us/docs/zoom-apps/",
+   "title": "Zoom Apps - Zoom Apps - Zoom Developer Docs",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S3",
+   "url": "https://developers.zoom.us/docs/integrations/",
+   "title": "Integrations (OAuth apps) - Integrations - Zoom Developer Docs",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S4",
+   "url": "https://developers.zoom.us/docs/meeting-sdk/unreal/pkce.md",
+   "title": "SDK authorization and PKCE OAuth",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S5",
+   "url": "https://developers.zoom.us/docs/distribute/",
+   "title": "App distribution - Distribute - Zoom Developer Docs",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S6",
+   "url": "https://developers.zoom.us/docs/integrations/oauth/",
+   "title": "OAuth 2.0 - Integrations - Zoom Developer Docs",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S7",
+   "url": "https://developers.zoom.us/docs/chat/installation-and-authentication.md",
+   "title": "Authorize",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S8",
+   "url": "https://developers.zoom.us/docs/distribute/app-review-guidelines.md",
+   "title": "App Review Guidelines and Principles",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S9",
+   "url": "https://developers.zoom.us/docs/distribute/published-apps/ongoing-monitoring-and-reviews.md",
+   "title": "Ongoing Monitoring and Reviews",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S10",
+   "url": "https://developers.zoom.us/docs/distribute/published-apps/reviews-and-ratings.md",
+   "title": "App reviews and ratings",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S11",
+   "url": "https://developers.zoom.us/docs/integrations/create/",
+   "title": "Create an OAuth app - Integrations - Zoom Developer Docs",
+   "status": 200,
+   "kind": "provider"
+  }
+ ],
+ "duration_ms": 12530
+}

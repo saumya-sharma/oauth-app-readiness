@@ -1,0 +1,630 @@
+{
+ "slug": "strava",
+ "name": "Strava",
+ "website": "https://www.strava.com/",
+ "kind": "generated",
+ "query": "Strava",
+ "generated_at": "2026-12-09T05:24:19.156Z",
+ "composio": null,
+ "signals": {
+  "review": [
+   "S1",
+   "S2",
+   "S5",
+   "S6",
+   "S7",
+   "S8",
+   "S9",
+   "S10"
+  ],
+  "limits": [
+   "S1",
+   "S2",
+   "S8"
+  ],
+  "scopes": [
+   "S1",
+   "S2",
+   "S5",
+   "S6",
+   "S7",
+   "S9"
+  ],
+  "admin": [
+   "S1",
+   "S2",
+   "S5",
+   "S6"
+  ],
+  "register": [
+   "S1",
+   "S4",
+   "S6",
+   "S7"
+  ],
+  "tokens": [
+   "S1",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S9",
+   "S11"
+  ],
+  "business": [
+   "S2",
+   "S10"
+  ],
+  "redirect": [
+   "S9"
+  ],
+  "cost": [
+   "S9"
+  ]
+ },
+ "heuristic": {
+  "level": 4,
+  "why": [
+   "review, verification or marketplace language found",
+   "business, legal or domain requirements found",
+   "pricing, partner or paid plan language found"
+  ],
+  "note": "Keyword signals only. A statement about review may describe an optional step."
+ },
+ "tests": [
+  {
+   "id": "T1",
+   "what": "Tried 16 well-known discovery URLs on 8 hosts",
+   "result": "none returned a discovery document, so endpoints must come from the docs",
+   "ok": false,
+   "kind": "discovery"
+  },
+  {
+   "id": "T2",
+   "what": "Opened https://strava.com/settings/api with no session",
+   "result": "redirected to sign-in (https://www.strava.com/login)",
+   "ok": true,
+   "kind": "console",
+   "url": "https://strava.com/settings/api"
+  }
+ ],
+ "log": [
+  {
+   "t": 0,
+   "msg": "Input read as an app name: Strava"
+  },
+  {
+   "t": 1,
+   "msg": "Not in Composio's OAuth toolkit catalogue (351 OAuth toolkits checked). Continuing with the provider's own docs."
+  },
+  {
+   "t": 336,
+   "msg": "Provider website: https://www.strava.com/ (via Wikidata Q13884156 (Strava))."
+  },
+  {
+   "t": 336,
+   "msg": "Probing OAuth and OpenID discovery documents on likely auth hosts."
+  },
+  {
+   "t": 2013,
+   "msg": "Test T1: Tried 16 well-known discovery URLs on 8 hosts: none returned a discovery document, so endpoints must come from the docs"
+  },
+  {
+   "t": 2013,
+   "msg": "Looking for developer documentation on 13 candidate locations."
+  },
+  {
+   "t": 5075,
+   "msg": "Developer pages found: https://developers.strava.com/"
+  },
+  {
+   "t": 5556,
+   "msg": "Reading the 6 most relevant doc pages."
+  },
+  {
+   "t": 7521,
+   "msg": "Read https://developers.strava.com/docs/getting-started/ (HTTP 200)."
+  },
+  {
+   "t": 7522,
+   "msg": "Test T2: Opened https://strava.com/settings/api with no session: redirected to sign-in (https://www.strava.com/login)"
+  },
+  {
+   "t": 7522,
+   "msg": "Read https://www.strava.com/legal/api_policy (HTTP 200)."
+  },
+  {
+   "t": 7522,
+   "msg": "Read https://developers.strava.com/guidelines/ (HTTP 200)."
+  },
+  {
+   "t": 7522,
+   "msg": "Read https://developers.strava.com/ (HTTP 200)."
+  },
+  {
+   "t": 7522,
+   "msg": "Read https://developers.strava.com/docs/changelog/ (HTTP 200)."
+  },
+  {
+   "t": 7522,
+   "msg": "Following 6 more links found on those pages."
+  },
+  {
+   "t": 10250,
+   "msg": "Read https://developers.strava.com/docs/authentication/ (HTTP 200)."
+  },
+  {
+   "t": 10250,
+   "msg": "Read https://developers.strava.com/docs/oauth-updates/ (HTTP 200)."
+  },
+  {
+   "t": 10250,
+   "msg": "Read https://developers.strava.com/docs/rate-limits/ (HTTP 200)."
+  },
+  {
+   "t": 10250,
+   "msg": "Read https://developers.strava.com/docs/webhooks/ (HTTP 200)."
+  },
+  {
+   "t": 10250,
+   "msg": "Read https://www.strava.com/legal/api (HTTP 200)."
+  },
+  {
+   "t": 10250,
+   "msg": "Read https://developers.strava.com/docs/reference/ (HTTP 200)."
+  },
+  {
+   "t": 10264,
+   "msg": "Extracted 89 OAuth-related statements from 11 sources."
+  },
+  {
+   "t": 10264,
+   "msg": "Writing the guide with a language model (groq, openai/gpt-oss-120b). Only the excerpts above are given to it."
+  },
+  {
+   "t": 17155,
+   "msg": "Context check by a second model pass: 22 claims read against the text around their quotes, 5 downgraded, 0 flagged as partly supported."
+  },
+  {
+   "t": 17155,
+   "msg": "Checked quotes: 25 found on the cited pages, 1 downgraded to uncertain."
+  }
+ ],
+ "summary": "Strava uses OAuth 2.0 with short-lived access tokens and refresh tokens. You can test with a single-player app for up to ten athletes, but any larger deployment requires a review. Rate limits and athlete capacity are enforced by Strava.",
+ "difficulty": {
+  "level": 4,
+  "label": "High",
+  "reason": "App must be reviewed to exceed ten athletes and to raise rate limits; review timing is unknown."
+ },
+ "time": {
+  "hands_on": "unknown",
+  "approval_wait": "unknown",
+  "total": "unknown",
+  "ev": {
+   "t": "source",
+   "s": [
+    "S1"
+   ],
+   "q": "Once your app reaches 10 connected athletes and you’re ready to scale further, please submit your app for review !",
+   "verified": true
+  }
+ },
+ "decide_first": [
+  {
+   "text": "Create a Strava developer application in the API Settings Dashboard",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S1"
+    ],
+    "q": "To get data on athletes, you will have to make an application and request that athletes sign in with Strava",
+    "note": "Context check: the quote is on the page, but the passage around it does not support this claim (Passage does not mention the API Settings Dashboard)."
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Register the app",
+   "detail": "Sign in to developers.strava.com, create a new application, choose a name, and note the client ID and secret.",
+   "who": "you",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S1"
+    ],
+    "q": "To get data on athletes, you will have to make an application and request that athletes sign in with Strava",
+    "note": "Context check: the quote is on the page, but the passage around it does not support this claim (Passage does not describe signing in or noting client ID/secret)."
+   }
+  },
+  {
+   "title": "Set redirect URI",
+   "detail": "Enter a callback URL that matches your domain; localhost and 127.0.0.1 are pre-approved.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S6"
+    ],
+    "q": "Must be within the callback domain specified by the application. localhost and 127.0.0.1 are white-listed",
+    "verified": true
+   }
+  },
+  {
+   "title": "Choose scopes",
+   "detail": "Select required scopes as a comma-separated list; the agent can draft the list based on needed data.",
+   "who": "agent",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S6"
+    ],
+    "q": "scope required string, in query Requested scopes, as a comma- or URL-safe space-delimited string",
+    "verified": true
+   }
+  },
+  {
+   "title": "Implement authorization flow",
+   "detail": "Redirect the user to https://www.strava.com/oauth/authorize with response_type=code, client_id, redirect_uri, and scope. Use approval_prompt=auto unless you need to force consent.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S6"
+    ],
+    "q": "response_type required string, in query Must be code",
+    "verified": true
+   }
+  },
+  {
+   "title": "Exchange code for tokens",
+   "detail": "POST to https://www.strava.com/oauth/token with client ID, client secret, code and grant_type=authorization_code to receive a short-lived access token and a refresh token.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S6"
+    ],
+    "q": "The application must now call the POST https://www.strava.com/oauth/token with its client ID and client secret to exchange the authorization code",
+    "verified": true
+   }
+  },
+  {
+   "title": "Refresh access token",
+   "detail": "When the short-lived token expires, POST to the same token endpoint with grant_type=refresh_token and the refresh token to obtain a new access token.",
+   "who": "you",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S5"
+    ],
+    "q": "All apps must use the improved OAuth with refresh tokens and new scopes",
+    "note": "Context check: the quote is on the page, but the passage around it does not support this claim (Passage does not mention refresh_token flow)."
+   }
+  },
+  {
+   "title": "Test with your own athlete account",
+   "detail": "In single-player mode you can authenticate only your own Strava account; this works without review.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S8"
+    ],
+    "q": "Developers in Single Player Mode can use their app solely for themselves, and can access their own data",
+    "verified": true
+   }
+  },
+  {
+   "title": "Submit for review to increase capacity",
+   "detail": "When you need more than ten athletes or higher rate limits, request a review via the API Settings Dashboard; approval time is unknown.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Once your app reaches 10 connected athletes and you’re ready to scale further, please submit your app for review !",
+    "verified": true
+   }
+  }
+ ],
+ "requirements": [
+  {
+   "text": "A verified Strava account to create a developer application",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S1"
+    ],
+    "q": "To get data on athletes, you will have to make an application",
+    "note": "Context check: the quote is on the page, but the passage around it does not support this claim (Passage does not mention account verification)."
+   }
+  },
+  {
+   "text": "Agreement to the Strava API Policy and Terms of Service",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S10"
+    ],
+    "q": "The Strava API Materials are made available subject solely to the terms and conditions of this Agreement",
+    "note": "The cited quote was not found on S10, so this is unverified."
+   }
+  },
+  {
+   "text": "A callback domain that matches the one entered in the app settings",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S6"
+    ],
+    "q": "Must be within the callback domain specified by the application",
+    "verified": true
+   }
+  },
+  {
+   "text": "Selection of appropriate OAuth scopes for the data you need",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S6"
+    ],
+    "q": "scope required string, in query Requested scopes",
+    "verified": true
+   }
+  },
+  {
+   "text": "Compliance with athlete capacity limits (≤10 athletes before review)",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S8"
+    ],
+    "q": "If you want to scale beyond 10 connected athletes you’ll need to submit your app for review",
+    "verified": true
+   }
+  }
+ ],
+ "gotchas": [
+  {
+   "text": "Only ten athletes can be authenticated before the app is reviewed",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Once your app reaches 10 connected athletes and you’re ready to scale further, please submit your app for review !",
+    "verified": true
+   }
+  },
+  {
+   "text": "Rate limits are 200 requests per 15 min for reads and 400 overall; higher limits require discretionary approval",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Read read limits: 200 requests / 15min & 2,000 requests / day Overall rate limits: 400 requests / 15min & 4,000 requests / day",
+    "verified": true
+   }
+  },
+  {
+   "text": "Access tokens are short-lived; you must implement refresh-token logic",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S5"
+    ],
+    "q": "All apps must use the improved OAuth with refresh tokens and new scopes",
+    "verified": true
+   }
+  },
+  {
+   "text": "Webhooks require a validation GET that must echo back hub.challenge",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S9"
+    ],
+    "q": "hub.challenge string Random string the callback address must echo back to verify its existence",
+    "verified": true
+   }
+  },
+  {
+   "text": "Future API base URL will change to https://api-v3.strava.com; plan migration",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S5"
+    ],
+    "q": "The API base URL is changing from https://www.strava.com/api/v3 to https://api-v3.strava.com",
+    "verified": true
+   }
+  },
+  {
+   "text": "Increasing athlete capacity or rate limits is at Strava’s discretion and not guaranteed",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "Admission to the Strava Developer Program is at Strava's discretion and is not guaranteed",
+    "verified": true
+   }
+  },
+  {
+   "text": "Never expose client secret, access or refresh tokens in public code",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S4"
+    ],
+    "q": "Remember, never share access tokens, refresh tokens, authorization codes, or your client secret in a public forum",
+    "verified": true
+   }
+  },
+  {
+   "text": "If you need to display data for users other than the authenticated athlete, you must be approved for an allowlist",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S2"
+    ],
+    "q": "Scope of Data Access Unless your Developer Application has an athlete capacity of 9,999 or less, you may display or disclose to an end user only the specific Strava Data related to that end user",
+    "note": "Context check: the quote is on the page, but the passage around it does not support this claim (Passage discusses data display restrictions but not an allowlist requirement)."
+   }
+  }
+ ],
+ "agent_can": [
+  "Choose scopes"
+ ],
+ "you_must": [
+  "Register the app",
+  "Set redirect URI",
+  "Implement authorization flow",
+  "Exchange code for tokens",
+  "Refresh access token",
+  "Test with your own athlete account",
+  "Submit for review to increase capacity"
+ ],
+ "blockers": [
+  {
+   "blocker": "Cannot authenticate more than ten athletes before review",
+   "fix": "Submit app for review to increase athlete capacity",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Once your app reaches 10 connected athletes and you’re ready to scale further, please submit your app for review !",
+    "verified": true
+   }
+  },
+  {
+   "blocker": "Higher rate limits are not guaranteed",
+   "fix": "Request rate-limit increase via the developer dashboard; approval is at Strava’s discretion",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "Admission to the Strava Developer Program is at Strava's discretion and is not guaranteed",
+    "verified": true
+   }
+  },
+  {
+   "blocker": "Upcoming API base-URL change may break calls",
+   "fix": "Update endpoints to https://api-v3.strava.com before September 2026",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S5"
+    ],
+    "q": "The API base URL is changing from https://www.strava.com/api/v3 to https://api-v3.strava.com",
+    "verified": true
+   }
+  }
+ ],
+ "checklist": [
+  "Register the app",
+  "Set redirect URI",
+  "Choose scopes",
+  "Implement authorization flow",
+  "Exchange code for tokens",
+  "Refresh access token",
+  "Test with your own athlete account",
+  "Submit for review to increase capacity"
+ ],
+ "model": "openai/gpt-oss-120b",
+ "mode": "llm",
+ "verification_context": {
+  "checked": 22,
+  "downgraded": 5,
+  "partial": 0,
+  "model": "openai/gpt-oss-20b"
+ },
+ "verification": {
+  "quotes_verified": 25,
+  "downgraded": 1
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "url": "https://developers.strava.com/docs/getting-started/",
+   "title": "Strava Developers",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S2",
+   "url": "https://www.strava.com/legal/api_policy",
+   "title": "https://www.strava.com/legal/api_policy",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S3",
+   "url": "https://developers.strava.com/guidelines/",
+   "title": "Strava Developers",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S4",
+   "url": "https://developers.strava.com/",
+   "title": "Strava Developers",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S5",
+   "url": "https://developers.strava.com/docs/changelog/",
+   "title": "Strava Developers",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S6",
+   "url": "https://developers.strava.com/docs/authentication/",
+   "title": "Strava Developers",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S7",
+   "url": "https://developers.strava.com/docs/oauth-updates/",
+   "title": "Strava Developers",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S8",
+   "url": "https://developers.strava.com/docs/rate-limits/",
+   "title": "Strava Developers",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S9",
+   "url": "https://developers.strava.com/docs/webhooks/",
+   "title": "Strava Developers",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S10",
+   "url": "https://www.strava.com/legal/api",
+   "title": "https://www.strava.com/legal/api",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S11",
+   "url": "https://developers.strava.com/docs/reference/",
+   "title": "Strava Developers",
+   "status": 200,
+   "kind": "provider"
+  }
+ ],
+ "duration_ms": 17155
+}

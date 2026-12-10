@@ -1,0 +1,1289 @@
+{
+ "checked_at": "2026-12-09T05:28:21.283Z",
+ "guides": [
+  {
+   "slug": "github",
+   "name": "GitHub",
+   "counts": {
+    "uncertain": 1,
+    "quote-verified": 12,
+    "tested": 3
+   },
+   "fetchStatus": {
+    "gh1": {
+     "status": 200
+    },
+    "gh3": {
+     "status": 200
+    },
+    "gh2": {
+     "status": 200
+    },
+    "c0": {
+     "status": 200
+    },
+    "c1": {
+     "status": 200
+    }
+   },
+   "results": [
+    {
+     "where": "time",
+     "type": "uncertain",
+     "status": "uncertain"
+    },
+    {
+     "where": "decide_first[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c0"
+     ],
+     "foundIn": [
+      "c0"
+     ]
+    },
+    {
+     "where": "decide_first[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "gh2"
+     ],
+     "foundIn": [
+      "gh2"
+     ]
+    },
+    {
+     "where": "decide_first[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c0"
+     ],
+     "foundIn": [
+      "c0"
+     ]
+    },
+    {
+     "where": "steps[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[1]",
+     "type": "tested",
+     "status": "tested"
+    },
+    {
+     "where": "steps[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "gh1"
+     ],
+     "foundIn": [
+      "gh1"
+     ]
+    },
+    {
+     "where": "steps[3]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[4]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[5]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "gh3"
+     ],
+     "foundIn": [
+      "gh3"
+     ]
+    },
+    {
+     "where": "requirements[0]",
+     "type": "tested",
+     "status": "tested"
+    },
+    {
+     "where": "requirements[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "gh1"
+     ],
+     "foundIn": [
+      "gh1"
+     ]
+    },
+    {
+     "where": "gotchas[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "gh3"
+     ],
+     "foundIn": [
+      "gh3"
+     ]
+    },
+    {
+     "where": "gotchas[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "gh1"
+     ],
+     "foundIn": [
+      "gh1"
+     ]
+    },
+    {
+     "where": "gotchas[2]",
+     "type": "tested",
+     "status": "tested"
+    },
+    {
+     "where": "blockers[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "gh3",
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "gmail",
+   "name": "Gmail (Google)",
+   "counts": {
+    "quote-verified": 20,
+    "tested": 1
+   },
+   "fetchStatus": {
+    "g4": {
+     "status": 200
+    },
+    "g3": {
+     "status": 200
+    },
+    "g5": {
+     "status": 200
+    },
+    "g2": {
+     "status": 200
+    },
+    "g6": {
+     "status": 200
+    },
+    "g7": {
+     "status": 200
+    },
+    "c1": {
+     "status": 200
+    }
+   },
+   "results": [
+    {
+     "where": "time",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g4"
+     ],
+     "foundIn": [
+      "g4"
+     ]
+    },
+    {
+     "where": "decide_first[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g5"
+     ],
+     "foundIn": [
+      "g5",
+      "g5"
+     ]
+    },
+    {
+     "where": "decide_first[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "decide_first[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[0]",
+     "type": "tested",
+     "status": "tested"
+    },
+    {
+     "where": "steps[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g3"
+     ],
+     "foundIn": [
+      "g3"
+     ]
+    },
+    {
+     "where": "steps[3]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[4]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[5]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g2"
+     ],
+     "foundIn": [
+      "g2"
+     ]
+    },
+    {
+     "where": "steps[6]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g6"
+     ],
+     "foundIn": [
+      "g6"
+     ]
+    },
+    {
+     "where": "requirements[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g2"
+     ],
+     "foundIn": [
+      "g2"
+     ]
+    },
+    {
+     "where": "requirements[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g2"
+     ],
+     "foundIn": [
+      "g2"
+     ]
+    },
+    {
+     "where": "requirements[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g4"
+     ],
+     "foundIn": [
+      "g4"
+     ]
+    },
+    {
+     "where": "gotchas[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g3"
+     ],
+     "foundIn": [
+      "g3"
+     ]
+    },
+    {
+     "where": "gotchas[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g3"
+     ],
+     "foundIn": [
+      "g3"
+     ]
+    },
+    {
+     "where": "gotchas[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g7"
+     ],
+     "foundIn": [
+      "g7"
+     ]
+    },
+    {
+     "where": "gotchas[3]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "gotchas[4]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g3"
+     ],
+     "foundIn": [
+      "g3"
+     ]
+    },
+    {
+     "where": "blockers[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g3"
+     ],
+     "foundIn": [
+      "g3"
+     ]
+    },
+    {
+     "where": "blockers[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "g2"
+     ],
+     "foundIn": [
+      "g2"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "meta-facebook",
+   "name": "Meta (Facebook Pages and Instagram)",
+   "counts": {
+    "uncertain": 1,
+    "quote-verified": 18,
+    "tested": 1
+   },
+   "fetchStatus": {
+    "m4": {
+     "status": 200
+    },
+    "m5": {
+     "status": 200
+    },
+    "m1": {
+     "status": 200
+    },
+    "m3": {
+     "status": 200
+    },
+    "m2": {
+     "status": 200
+    },
+    "c1": {
+     "status": 200
+    },
+    "c2": {
+     "status": 200
+    }
+   },
+   "results": [
+    {
+     "where": "time",
+     "type": "uncertain",
+     "status": "uncertain"
+    },
+    {
+     "where": "decide_first[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "m1"
+     ],
+     "foundIn": [
+      "m1"
+     ]
+    },
+    {
+     "where": "decide_first[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c2"
+     ],
+     "foundIn": [
+      "c2"
+     ]
+    },
+    {
+     "where": "decide_first[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1",
+      "c2"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[3]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "m4"
+     ],
+     "foundIn": [
+      "m4"
+     ]
+    },
+    {
+     "where": "steps[4]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "m2"
+     ],
+     "foundIn": [
+      "m2"
+     ]
+    },
+    {
+     "where": "steps[5]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "m1"
+     ],
+     "foundIn": [
+      "m1"
+     ]
+    },
+    {
+     "where": "steps[6]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "m4"
+     ],
+     "foundIn": [
+      "m4"
+     ]
+    },
+    {
+     "where": "requirements[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "m2"
+     ],
+     "foundIn": [
+      "m2"
+     ]
+    },
+    {
+     "where": "requirements[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "m1"
+     ],
+     "foundIn": [
+      "m1"
+     ]
+    },
+    {
+     "where": "requirements[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "m3"
+     ],
+     "foundIn": [
+      "m3"
+     ]
+    },
+    {
+     "where": "gotchas[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "m1"
+     ],
+     "foundIn": [
+      "m1"
+     ]
+    },
+    {
+     "where": "gotchas[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "gotchas[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "m5"
+     ],
+     "foundIn": [
+      "m5"
+     ]
+    },
+    {
+     "where": "gotchas[3]",
+     "type": "tested",
+     "status": "tested"
+    },
+    {
+     "where": "blockers[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "m1"
+     ],
+     "foundIn": [
+      "m1"
+     ]
+    },
+    {
+     "where": "blockers[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "m1"
+     ],
+     "foundIn": [
+      "m1"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "microsoft-outlook",
+   "name": "Microsoft Outlook (Entra ID)",
+   "counts": {
+    "uncertain": 2,
+    "quote-verified": 16
+   },
+   "fetchStatus": {
+    "ms1": {
+     "status": 200
+    },
+    "ms2": {
+     "status": 200
+    },
+    "ms3": {
+     "status": 200
+    },
+    "c1": {
+     "status": 200
+    }
+   },
+   "results": [
+    {
+     "where": "time",
+     "type": "uncertain",
+     "status": "uncertain"
+    },
+    {
+     "where": "decide_first[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "decide_first[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "decide_first[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "ms2"
+     ],
+     "foundIn": [
+      "ms2"
+     ]
+    },
+    {
+     "where": "steps[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1",
+      "ms1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[3]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[4]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[5]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[6]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "ms2"
+     ],
+     "foundIn": [
+      "ms2"
+     ]
+    },
+    {
+     "where": "requirements[0]",
+     "type": "uncertain",
+     "status": "uncertain"
+    },
+    {
+     "where": "requirements[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "ms2"
+     ],
+     "foundIn": [
+      "ms2"
+     ]
+    },
+    {
+     "where": "gotchas[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "ms2"
+     ],
+     "foundIn": [
+      "ms2"
+     ]
+    },
+    {
+     "where": "gotchas[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "ms3"
+     ],
+     "foundIn": [
+      "ms3"
+     ]
+    },
+    {
+     "where": "gotchas[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "gotchas[3]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "blockers[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "ms3"
+     ],
+     "foundIn": [
+      "ms3"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "slack",
+   "name": "Slack",
+   "counts": {
+    "quote-verified": 16,
+    "uncertain": 1,
+    "tested": 1
+   },
+   "fetchStatus": {
+    "c1": {
+     "status": 200
+    },
+    "sl2": {
+     "status": 200
+    },
+    "sl3": {
+     "status": 200
+    },
+    "sl1": {
+     "status": 200
+    },
+    "sl4": {
+     "status": 200
+    }
+   },
+   "results": [
+    {
+     "where": "time",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "sl2"
+     ],
+     "foundIn": [
+      "sl2"
+     ]
+    },
+    {
+     "where": "decide_first[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "decide_first[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "decide_first[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "sl3"
+     ],
+     "foundIn": [
+      "sl3"
+     ]
+    },
+    {
+     "where": "steps[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[3]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[4]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "sl1"
+     ],
+     "foundIn": [
+      "sl1"
+     ]
+    },
+    {
+     "where": "steps[5]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "sl2"
+     ],
+     "foundIn": [
+      "sl2"
+     ]
+    },
+    {
+     "where": "requirements[0]",
+     "type": "uncertain",
+     "status": "uncertain"
+    },
+    {
+     "where": "requirements[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "sl4"
+     ],
+     "foundIn": [
+      "sl4"
+     ]
+    },
+    {
+     "where": "requirements[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "sl2"
+     ],
+     "foundIn": [
+      "sl2"
+     ]
+    },
+    {
+     "where": "gotchas[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "sl3"
+     ],
+     "foundIn": [
+      "sl3"
+     ]
+    },
+    {
+     "where": "gotchas[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "sl1"
+     ],
+     "foundIn": [
+      "sl1"
+     ]
+    },
+    {
+     "where": "gotchas[2]",
+     "type": "tested",
+     "status": "tested"
+    },
+    {
+     "where": "blockers[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "sl1"
+     ],
+     "foundIn": [
+      "sl1"
+     ]
+    },
+    {
+     "where": "blockers[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "sl3"
+     ],
+     "foundIn": [
+      "sl3"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "x-twitter",
+   "name": "X (Twitter)",
+   "counts": {
+    "uncertain": 1,
+    "quote-verified": 13,
+    "tested": 1
+   },
+   "fetchStatus": {
+    "x2": {
+     "status": 200
+    },
+    "x1": {
+     "status": 200
+    },
+    "c1": {
+     "status": 200
+    }
+   },
+   "results": [
+    {
+     "where": "time",
+     "type": "uncertain",
+     "status": "uncertain"
+    },
+    {
+     "where": "decide_first[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "decide_first[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "x1"
+     ],
+     "foundIn": [
+      "x1"
+     ]
+    },
+    {
+     "where": "steps[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[3]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "steps[4]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "x1"
+     ],
+     "foundIn": [
+      "x1"
+     ]
+    },
+    {
+     "where": "steps[5]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "x2"
+     ],
+     "foundIn": [
+      "x2"
+     ]
+    },
+    {
+     "where": "requirements[0]",
+     "type": "tested",
+     "status": "tested"
+    },
+    {
+     "where": "requirements[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "x2"
+     ],
+     "foundIn": [
+      "x2"
+     ]
+    },
+    {
+     "where": "gotchas[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "x2"
+     ],
+     "foundIn": [
+      "x2"
+     ]
+    },
+    {
+     "where": "gotchas[1]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    },
+    {
+     "where": "gotchas[2]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "x1"
+     ],
+     "foundIn": [
+      "x1",
+      "x1"
+     ]
+    },
+    {
+     "where": "blockers[0]",
+     "type": "source",
+     "status": "quote-verified",
+     "sources": [
+      "c1"
+     ],
+     "foundIn": [
+      "c1"
+     ]
+    }
+   ]
+  }
+ ]
+}

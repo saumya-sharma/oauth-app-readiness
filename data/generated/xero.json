@@ -1,0 +1,550 @@
+{
+ "slug": "xero",
+ "name": "Xero",
+ "website": "https://xero.com",
+ "kind": "generated",
+ "query": "xero.com",
+ "generated_at": "2026-12-09T05:25:01.189Z",
+ "composio": {
+  "slug": "XERO",
+  "managed": false,
+  "auth": [
+   "OAUTH2"
+  ],
+  "url": "https://docs.composio.dev/toolkits/xero"
+ },
+ "signals": {
+  "register": [
+   "S1",
+   "S3"
+  ],
+  "scopes": [
+   "S1",
+   "S4"
+  ],
+  "tokens": [
+   "S1"
+  ],
+  "review": [
+   "S2",
+   "S3",
+   "S4",
+   "S8"
+  ],
+  "cost": [
+   "S3",
+   "S5"
+  ]
+ },
+ "heuristic": {
+  "level": 3,
+  "why": [
+   "review, verification or marketplace language found",
+   "pricing, partner or paid plan language found"
+  ],
+  "note": "Keyword signals only. A statement about review may describe an optional step."
+ },
+ "tests": [
+  {
+   "id": "T1",
+   "what": "Tried 16 well-known discovery URLs on 8 hosts",
+   "result": "none returned a discovery document, so endpoints must come from the docs",
+   "ok": false,
+   "kind": "discovery"
+  },
+  {
+   "id": "T2",
+   "what": "Opened https://developer.xero.com/build-for-many-orgs with no session",
+   "result": "HTTP 200, no redirect to sign-in seen (the page may handle sign-in in the browser)",
+   "ok": true,
+   "kind": "console",
+   "url": "https://developer.xero.com/build-for-many-orgs"
+  },
+  {
+   "id": "T3",
+   "what": "Opened https://developer.xero.com/build-for-a-client with no session",
+   "result": "HTTP 200, no redirect to sign-in seen (the page may handle sign-in in the browser)",
+   "ok": true,
+   "kind": "console",
+   "url": "https://developer.xero.com/build-for-a-client"
+  }
+ ],
+ "log": [
+  {
+   "t": 0,
+   "msg": "Input read as a website: https://xero.com"
+  },
+  {
+   "t": 1,
+   "msg": "Found in Composio's OAuth toolkit catalogue: Xero (XERO). Composio-managed OAuth app: no."
+  },
+  {
+   "t": 1328,
+   "msg": "Read Composio's Xero toolkit page (3442 characters before the tool list)."
+  },
+  {
+   "t": 1328,
+   "msg": "Provider website: https://xero.com (via given)."
+  },
+  {
+   "t": 1328,
+   "msg": "Probing OAuth and OpenID discovery documents on likely auth hosts."
+  },
+  {
+   "t": 5290,
+   "msg": "Test T1: Tried 16 well-known discovery URLs on 8 hosts: none returned a discovery document, so endpoints must come from the docs"
+  },
+  {
+   "t": 5290,
+   "msg": "Looking for developer documentation on 14 candidate locations."
+  },
+  {
+   "t": 8123,
+   "msg": "Developer pages found: https://developer.xero.com/"
+  },
+  {
+   "t": 9052,
+   "msg": "Reading the 6 most relevant doc pages."
+  },
+  {
+   "t": 11598,
+   "msg": "Skipped https://developer.xero.com/documentation/guides/oauth2/overview (HTTP 200)."
+  },
+  {
+   "t": 11598,
+   "msg": "Skipped https://developer.xero.com/documentation/getting-started-guide (HTTP 200)."
+  },
+  {
+   "t": 11598,
+   "msg": "Read https://developer.xero.com/partner/developer-partner (HTTP 200)."
+  },
+  {
+   "t": 11598,
+   "msg": "Skipped https://developer.xero.com/documentation/xero-app-store/app-partner-guides/pathways-to-grow (HTTP 200)."
+  },
+  {
+   "t": 11598,
+   "msg": "Read https://developer.xero.com/xero-developer-platform-terms-conditions (HTTP 200)."
+  },
+  {
+   "t": 11598,
+   "msg": "Read https://developer.xero.com/xero-developer-platform-commercial-terms (HTTP 200)."
+  },
+  {
+   "t": 11599,
+   "msg": "Following 7 more links found on those pages."
+  },
+  {
+   "t": 13273,
+   "msg": "Skipped https://developer.xero.com/documentation/guides/oauth2/limits (HTTP 200)."
+  },
+  {
+   "t": 13273,
+   "msg": "Read https://developer.xero.com/partner/xero-developer-partner-terms-of-agreement (HTTP 200)."
+  },
+  {
+   "t": 13274,
+   "msg": "Skipped https://developer.xero.com/documentation/guides/oauth2/auth-flow (HTTP 200)."
+  },
+  {
+   "t": 13274,
+   "msg": "Skipped https://developer.xero.com/documentation/getting-started-guide/ (HTTP 200)."
+  },
+  {
+   "t": 13274,
+   "msg": "Read https://developer.xero.com/xero-developer-advisory-council-terms-and-conditions (HTTP 200)."
+  },
+  {
+   "t": 13274,
+   "msg": "Read https://developer.xero.com/xero-developer-platform-terms-conditions-archive (HTTP 200)."
+  },
+  {
+   "t": 13274,
+   "msg": "Read https://developer.xero.com/partner/security-requirements-for-developer-partners (HTTP 200)."
+  },
+  {
+   "t": 14146,
+   "msg": "Test T2: Opened https://developer.xero.com/build-for-many-orgs with no session: HTTP 200, no redirect to sign-in seen (the page may handle sign-in in the browser)"
+  },
+  {
+   "t": 15126,
+   "msg": "Test T3: Opened https://developer.xero.com/build-for-a-client with no session: HTTP 200, no redirect to sign-in seen (the page may handle sign-in in the browser)"
+  },
+  {
+   "t": 15128,
+   "msg": "Extracted 24 OAuth-related statements from 8 sources."
+  },
+  {
+   "t": 15128,
+   "msg": "Writing the guide with a language model (groq, openai/gpt-oss-120b). Only the excerpts above are given to it."
+  },
+  {
+   "t": 19878,
+   "msg": "Context check by a second model pass: 13 claims read against the text around their quotes, 1 downgraded, 2 flagged as partly supported."
+  },
+  {
+   "t": 19878,
+   "msg": "Checked quotes: 16 found on the cited pages, 1 downgraded to uncertain."
+  }
+ ],
+ "summary": "Xero requires you to register a developer app and become a Certified Development Partner before users can connect. You can test the OAuth flow in a single-organisation app, but production use needs certification. Certification may involve review of scopes, branding and use-case approval.",
+ "difficulty": {
+  "level": 3,
+  "label": "moderate",
+  "reason": "You must create an app, pass certification and possibly undergo review before public use."
+ },
+ "time": {
+  "hands_on": "2 to 4 hours",
+  "approval_wait": "unknown",
+  "total": "unknown",
+  "ev": {
+   "t": "source",
+   "s": [
+    "S2"
+   ],
+   "q": "Register with us Please read through the steps below to understand the requirements of becoming a certified developer partner",
+   "verified": true
+  }
+ },
+ "decide_first": [
+  {
+   "text": "Create a Xero developer app and configure OAuth2 scopes",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S1"
+    ],
+    "q": "The default auth config requests openid profile email offline_access plus read and write access to accounting, files, and projects",
+    "note": "The cited quote was not found on S1, so this is unverified."
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Sign up for a Xero developer account",
+   "detail": "Visit developer.xero.com and create an account if you do not already have one.",
+   "who": "you",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S3"
+    ],
+    "q": "You’re also solely responsible for any activity on your Xero developer account",
+    "note": "Context check: the quote is on the page, but the passage around it does not support this claim (passage discusses responsibilities, not signing up)."
+   }
+  },
+  {
+   "title": "Create a new Xero OAuth2 app",
+   "detail": "In the developer portal, add a new app, set the redirect URI, and note the client ID and secret.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "It also lets you control the app name users see and the permissions your integration requests",
+    "verified": true
+   }
+  },
+  {
+   "title": "Select required scopes",
+   "detail": "Add openid, profile, email, offline_access and any accounting scopes your integration needs (e.g. accounting.invoices).",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "The default auth config requests openid, profile, email, offline_access, plus read and write access to accounting",
+    "verified": true
+   }
+  },
+  {
+   "title": "Test the OAuth flow in a single-organisation app",
+   "detail": "Use the client ID/secret to obtain an access token for your own Xero organisation. No discovery document is provided, so use the endpoints documented by Xero.",
+   "who": "you",
+   "ev": {
+    "t": "tested",
+    "s": [
+     "T1"
+    ],
+    "note": "Discovery URLs returned no document; endpoints must be taken from docs"
+   }
+  },
+  {
+   "title": "Apply to become a Certified Development Partner",
+   "detail": "Submit the application, provide at least two completed integration references and await certification.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "Complete at least two Xero API integration projects We require an approved developer to have at least 2 integration projects",
+    "verified": true,
+    "partial": "passage mentions projects but not application process"
+   }
+  },
+  {
+   "title": "Submit your app for certification",
+   "detail": "Provide details of branding, scopes, use-case and security measures as required by Xero’s certification process.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S4"
+    ],
+    "q": "To offer Your Integration to our Users, you and Your App will need to be certified by us",
+    "verified": true
+   }
+  },
+  {
+   "title": "Wait for certification approval",
+   "detail": "Xero will review your app; timeline is not specified in the documentation.",
+   "who": "provider",
+   "ev": {
+    "t": "uncertain",
+    "note": "No explicit approval time given in sources"
+   }
+  },
+  {
+   "title": "Publish the app or use it privately",
+   "detail": "After certification you may list the app in the Xero App Store or keep it private for your users.",
+   "who": "you",
+   "ev": {
+    "t": "uncertain",
+    "note": "Process for private vs public listing not detailed"
+   }
+  }
+ ],
+ "requirements": [
+  {
+   "text": "Xero developer account",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S3"
+    ],
+    "q": "You’re also solely responsible for any activity on your Xero developer account",
+    "verified": true
+   }
+  },
+  {
+   "text": "OAuth2 client ID and secret from the Xero app dashboard",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "It also lets you control the app name users see and the permissions your integration requests",
+    "verified": true
+   }
+  },
+  {
+   "text": "At least two completed Xero integration projects for certification",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "Complete at least two Xero API integration projects",
+    "verified": true
+   }
+  },
+  {
+   "text": "Compliance with Xero security requirements for developer partners",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S8"
+    ],
+    "q": "Certified Xero Developer partners must at all times ensure that any Xero data held in their systems is stored in a secure way",
+    "verified": true
+   }
+  }
+ ],
+ "gotchas": [
+  {
+   "text": "No automatic discovery document; you must manually configure endpoints",
+   "ev": {
+    "t": "tested",
+    "s": [
+     "T1"
+    ],
+    "note": "Discovery URLs returned nothing"
+   }
+  },
+  {
+   "text": "Certification is mandatory for any app that will be offered to Xero users",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S4"
+    ],
+    "q": "To offer Your Integration to our Users, you and Your App will need to be certified",
+    "verified": true
+   }
+  },
+  {
+   "text": "Certification may require additional review for premium features",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S4"
+    ],
+    "q": "Your Single Organisation App may require our approval, as advised to you from time to time, in order to access certain premium features",
+    "verified": true
+   }
+  },
+  {
+   "text": "Scope selection must include openid, profile, email and offline_access even for basic use",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "The default auth config requests openid, profile, email, offline_access",
+    "verified": true
+   }
+  },
+  {
+   "text": "Xero may audit usage and enforce limits or fees with 30-day notice",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S3"
+    ],
+    "q": "We may also update or amend usage limits or fees ... at least 30 days’ before the update occurs",
+    "verified": true
+   }
+  },
+  {
+   "text": "Financial-service integrations need separate approval and terms",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S3"
+    ],
+    "q": "To use the developer platform to offer financial services ... your app ... will need to be approved by us",
+    "verified": true
+   }
+  }
+ ],
+ "agent_can": [],
+ "you_must": [
+  "Sign up for a Xero developer account",
+  "Create a new Xero OAuth2 app",
+  "Select required scopes",
+  "Test the OAuth flow in a single-organisation app",
+  "Apply to become a Certified Development Partner",
+  "Submit your app for certification",
+  "Publish the app or use it privately"
+ ],
+ "blockers": [
+  {
+   "blocker": "Missing certification",
+   "fix": "Complete two integration projects and apply for Certified Development Partner status",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "Complete at least two Xero API integration projects",
+    "verified": true,
+    "partial": "passage requires projects but not explicit application step"
+   }
+  },
+  {
+   "blocker": "No discovery document",
+   "fix": "Manually configure token and authorization endpoints from Xero docs",
+   "ev": {
+    "t": "tested",
+    "s": [
+     "T1"
+    ],
+    "note": "Discovery URLs returned no document"
+   }
+  }
+ ],
+ "checklist": [
+  "Sign up for a Xero developer account",
+  "Create a new Xero OAuth2 app",
+  "Select required scopes",
+  "Test the OAuth flow in a single-organisation app",
+  "Apply to become a Certified Development Partner",
+  "Submit your app for certification",
+  "Wait for certification approval",
+  "Publish the app or use it privately"
+ ],
+ "model": "openai/gpt-oss-120b",
+ "mode": "llm",
+ "verification_context": {
+  "checked": 13,
+  "downgraded": 1,
+  "partial": 2,
+  "model": "openai/gpt-oss-20b"
+ },
+ "verification": {
+  "quotes_verified": 16,
+  "downgraded": 1
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "url": "https://docs.composio.dev/toolkits/xero.md",
+   "title": "Xero",
+   "status": 200,
+   "kind": "composio"
+  },
+  {
+   "id": "S2",
+   "url": "https://developer.xero.com/partner/developer-partner",
+   "title": "Become a Certified Development Partner — Xero Developer",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S3",
+   "url": "https://developer.xero.com/xero-developer-platform-terms-conditions",
+   "title": "Developer Platform Terms and Conditions — Xero Developer",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S4",
+   "url": "https://developer.xero.com/xero-developer-platform-commercial-terms",
+   "title": "Xero Developer Platform Commercial Terms — Xero Developer",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S5",
+   "url": "https://developer.xero.com/partner/xero-developer-partner-terms-of-agreement",
+   "title": "Xero Developer Partner – terms of agreement — Xero Developer",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S6",
+   "url": "https://developer.xero.com/xero-developer-advisory-council-terms-and-conditions",
+   "title": "Xero Developer Advisory Council Terms and Conditions — Xero Developer",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S7",
+   "url": "https://developer.xero.com/xero-developer-platform-terms-conditions-archive",
+   "title": "Xero Developer Platform Terms and Conditions Archive — Xero Developer",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S8",
+   "url": "https://developer.xero.com/partner/security-requirements-for-developer-partners",
+   "title": "Security – requirements for developer partners — Xero Developer",
+   "status": 200,
+   "kind": "provider"
+  }
+ ],
+ "duration_ms": 19878
+}

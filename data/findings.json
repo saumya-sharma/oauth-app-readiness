@@ -1,0 +1,167 @@
+{
+ "learned": [
+  {
+   "app": "All",
+   "text": "Composio's catalogue lists 351 toolkits with OAuth2 or OAuth1 auth. 139 have a Composio-managed OAuth app. For the rest the developer must register their own app, so that is where setup guides save the most time.",
+   "sources": [
+    "https://docs.composio.dev/toolkits.md",
+    "https://docs.composio.dev/toolkits/managed-auth"
+   ]
+  },
+  {
+   "app": "All",
+   "text": "Even with a managed app, moving to your own app later means every user reconnects once. Composio's own docs say to move early if you expect volume. Each guide therefore opens with 'Do you need your own OAuth app?'.",
+   "sources": [
+    "https://docs.composio.dev/docs/authentication/custom-app-vs-managed-app.md"
+   ]
+  },
+  {
+   "app": "Gmail",
+   "text": "Read-only is not the light option. gmail.readonly, gmail.compose and gmail.modify are restricted scopes, like full mailbox access. Only gmail.send among the common ones is sensitive. Google estimates restricted scope verification at 6 weeks, with a yearly CASA assessment paid to a third-party assessor.",
+   "sources": [
+    "https://developers.google.com/workspace/gmail/api/auth/scopes",
+    "https://support.google.com/cloud/answer/13463817?hl=en"
+   ]
+  },
+  {
+   "app": "Gmail",
+   "text": "Testing mode is a trap for agents: test-user authorisations expire after 7 days, so an agent silently loses access every week unless only openid, email and profile are requested.",
+   "sources": [
+    "https://support.google.com/cloud/answer/15549945"
+   ]
+  },
+  {
+   "app": "Slack",
+   "text": "Since 29 May 2025, commercially distributed apps outside the Slack Marketplace get 1 request per minute and 15 objects per call on conversations.history and conversations.replies. For an agent that reads channels this pushes you into Marketplace review, which needs 10 active workspaces first and can take up to 10 business days plus up to 10 weeks.",
+   "sources": [
+    "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
+    "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide"
+   ]
+  },
+  {
+   "app": "Microsoft",
+   "text": "There is no app review, but enterprise tenants decide. Unverified multitenant apps registered after November 2020 can be blocked from user consent, and Microsoft recommends admins allow consent only for verified publishers.",
+   "sources": [
+    "https://learn.microsoft.com/en-us/entra/identity-platform/publisher-verification-overview",
+    "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-user-consent"
+   ]
+  },
+  {
+   "app": "GitHub",
+   "text": "OAuth App access restrictions are on by default for new organisations, so users can connect but org repositories stay invisible until an owner approves.",
+   "sources": [
+    "https://docs.github.com/en/organizations/managing-oauth-access-to-your-organizations-data/about-oauth-app-access-restrictions"
+   ]
+  },
+  {
+   "app": "Strava (generated)",
+   "text": "New Strava apps start in single player mode. You must submit for review to go beyond 10 connected athletes. The agent found this only after we fixed the extractor (see corrections).",
+   "sources": [
+    "https://developers.strava.com/docs/rate-limits/"
+   ]
+  }
+ ],
+ "corrected": [
+  {
+   "app": "X",
+   "text": "The brief and many older guides describe X API access as Free, Basic and Pro subscription tiers. X's current pricing page describes pay-per-use credits with no subscriptions. Composio also removed its managed X app in February 2026. The X guide uses the current model.",
+   "sources": [
+    "https://docs.x.com/x-api/getting-started/pricing",
+    "https://docs.composio.dev/toolkits/twitter.md"
+   ]
+  },
+  {
+   "app": "Meta",
+   "text": "Older guides list Access Verification (Tech Provider) as a required step. Meta's page now says it is no longer required, so we left it out of the steps and added it as a gotcha.",
+   "sources": [
+    "https://developers.facebook.com/documentation/development/release/access-verification.md"
+   ]
+  },
+  {
+   "app": "Slack",
+   "text": "Slack's OpenID discovery document points at Sign in with Slack, not the OAuth v2 install flow that API tokens come from. A generic client that trusts discovery would use the wrong endpoint. Added as a gotcha.",
+   "sources": [
+    "https://slack.com/.well-known/openid-configuration",
+    "https://docs.slack.dev/authentication/installing-with-oauth"
+   ]
+  },
+  {
+   "app": "Agent: Strava",
+   "text": "First live run missed the single player mode limit even though it read the page, because the sentence had no OAuth keyword and the first long page used up the prompt budget. We widened the relevance terms (capacity, review, certification) and split the budget across sources. The next run put the 10-athlete review requirement in the summary.",
+   "sources": []
+  },
+  {
+   "app": "Agent: model quotes",
+   "text": "The quote checker caught the model shortening or merging quotes, and in one Strava run it caught a quote that swapped 'Unless' for 'If', which reverses the meaning. Those claims were downgraded to uncertain automatically. We also normalise punctuation so that a quote ending in a full stop mid-sentence still matches.",
+   "sources": []
+  },
+  {
+   "app": "Agent: Meta docs",
+   "text": "Meta's /docs/ pages return HTTP 400 to a plain HTTP client. The same pages are published as Markdown via llms.txt, so the agent now reads llms.txt indexes where they exist.",
+   "sources": [
+    "https://developers.facebook.com/documentation/development/llms.txt"
+   ]
+  },
+  {
+   "app": "Agent: context check",
+   "text": "In one Zoom run the model wrote that Zoom gives no refresh token, quoting 'there is no separate refresh flow required'. The quote is real but belongs to a different app type; the General app response on the same page includes a refresh_token. We added a second model pass that re-reads each claim against about 250 characters either side of its quote and downgrades claims the passage does not support. It is a second line of defence, not a guarantee: in a later run it marked a correct 'implement a refresh flow' claim as only partly supported.",
+   "sources": [
+    "https://developers.zoom.us/docs/integrations/oauth/"
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "app": "Meta",
+   "text": "Meta does not publish App Review or Business Verification times in the pages we read. The guide says 'unknown' instead of quoting forum anecdotes.",
+   "sources": []
+  },
+  {
+   "app": "Microsoft",
+   "text": "No stated duration for publisher verification, and we could not test it without a Partner Program account.",
+   "sources": []
+  },
+  {
+   "app": "Slack, Meta, Microsoft, X",
+   "text": "Console pages such as api.slack.com/apps, developers.facebook.com/apps and portal.azure.com return a page shell to an anonymous request and handle sign-in in the browser, so the sign-in wall could not be confirmed over HTTP. GitHub, Google Cloud and the X developer portal did redirect to sign-in.",
+   "sources": []
+  },
+  {
+   "app": "All",
+   "text": "Hands-on times in the library are our estimates from the number of steps and fields, not timed runs. They are marked uncertain where no provider figure exists.",
+   "sources": []
+  },
+  {
+   "app": "Agent: Xero",
+   "text": "Xero's developer docs render in the browser, so the fetcher got almost no text from the OAuth pages and leaned on partner programme pages. One run said partner certification is mandatory, citing a real quote from the Certified Development Partner programme, which is a different thing; later runs hedge ('may be required'). Reading the limits page by hand shows the real constraint: an organisation can connect at most five uncertified apps, and free API plans get 1,000 calls per day per organisation. A quote check cannot catch a real quote used in the wrong context, which is why we added the context check, and why it is still the main limit of this approach.",
+   "sources": [
+    "https://developer.xero.com/documentation/guides/oauth2/limits",
+    "https://developer.xero.com/partner/developer-partner"
+   ]
+  }
+ ],
+ "generated_review": [
+  {
+   "app": "Zoom",
+   "text": "Checked by hand against developers.zoom.us/docs/distribute and /docs/integrations/oauth. Correct: public apps go through a review with a security audit, private and unlisted options exist for limited audiences, and access tokens last one hour. Wrong in one run: 'no refresh token' (see corrections). Overstated: 'PKCE is required' was inferred from a discovery document that only lists supported methods.",
+   "sources": [
+    "https://developers.zoom.us/docs/distribute/"
+   ]
+  },
+  {
+   "app": "Oura",
+   "text": "Good example of tested claims: the agent found an OAuth authorisation server metadata document at api.ouraring.com listing PKCE and 11 scopes, and confirmed the app console at cloud.ouraring.com/oauth/applications redirects to sign-in.",
+   "sources": [
+    "https://api.ouraring.com/.well-known/oauth-authorization-server"
+   ]
+  },
+  {
+   "app": "Strava",
+   "text": "Checked by hand against developers.strava.com/docs/rate-limits and the API policy. Correct after the extractor fix: new apps start in single player mode and must be submitted for review to go beyond 10 athletes; the API policy has a further tier at 9,999 users. Access tokens last six hours.",
+   "sources": [
+    "https://developers.strava.com/docs/rate-limits/",
+    "https://www.strava.com/legal/api_policy"
+   ]
+  }
+ ]
+}

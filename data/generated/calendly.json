@@ -1,0 +1,538 @@
+{
+ "slug": "calendly",
+ "name": "Calendly",
+ "website": "https://calendly.com/",
+ "kind": "generated",
+ "query": "Calendly",
+ "generated_at": "2026-12-09T05:26:29.986Z",
+ "composio": {
+  "slug": "CALENDLY",
+  "managed": true,
+  "auth": [
+   "OAUTH2"
+  ],
+  "url": "https://docs.composio.dev/toolkits/calendly"
+ },
+ "signals": {
+  "scopes": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S6",
+   "S11"
+  ],
+  "review": [
+   "S1",
+   "S3",
+   "S4",
+   "S6",
+   "S11"
+  ],
+  "register": [
+   "S1",
+   "S3",
+   "S4"
+  ],
+  "admin": [
+   "S1",
+   "S2",
+   "S6"
+  ],
+  "tokens": [
+   "S1",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S11"
+  ],
+  "redirect": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S6",
+   "S7"
+  ],
+  "cost": [
+   "S2",
+   "S6"
+  ]
+ },
+ "heuristic": {
+  "level": 3,
+  "why": [
+   "review, verification or marketplace language found",
+   "pricing, partner or paid plan language found"
+  ],
+  "note": "Keyword signals only. A statement about review may describe an optional step."
+ },
+ "tests": [
+  {
+   "id": "T1",
+   "what": "Fetched https://calendly.com/.well-known/openid-configuration",
+   "result": "discovery document found. Authorisation endpoint https://calendly.com/oauth/authorize; token endpoint https://calendly.com/oauth/token; PKCE methods S256; no scope list",
+   "ok": true,
+   "kind": "discovery",
+   "url": "https://calendly.com/.well-known/openid-configuration"
+  },
+  {
+   "id": "T2",
+   "what": "Fetched https://login.calendly.com/.well-known/openid-configuration",
+   "result": "discovery document found. Authorisation endpoint https://login.calendly.com/oauth2/v1/authorize; token endpoint https://login.calendly.com/oauth2/v1/token; PKCE methods S256; 7 scopes listed",
+   "ok": true,
+   "kind": "discovery",
+   "url": "https://login.calendly.com/.well-known/openid-configuration"
+  },
+  {
+   "id": "T3",
+   "what": "Opened https://developer.calendly.com/login?origin=https://developer.calendly.com/console/apps with no session",
+   "result": "redirected to sign-in (https://login.calendly.com/oauth2/default/v1/authorize?client_id=0oa98qo56zEjvSJxD4x7&redi)",
+   "ok": true,
+   "kind": "console",
+   "url": "https://developer.calendly.com/login?origin=https://developer.calendly.com/console/apps"
+  }
+ ],
+ "log": [
+  {
+   "t": 0,
+   "msg": "Input read as an app name: Calendly"
+  },
+  {
+   "t": 0,
+   "msg": "Found in Composio's OAuth toolkit catalogue: Calendly (CALENDLY). Composio-managed OAuth app: yes."
+  },
+  {
+   "t": 1705,
+   "msg": "Read Composio's Calendly toolkit page (3102 characters before the tool list)."
+  },
+  {
+   "t": 1996,
+   "msg": "Provider website: https://calendly.com/ (via Wikidata Q111946817 (Calendly))."
+  },
+  {
+   "t": 1997,
+   "msg": "Probing OAuth and OpenID discovery documents on likely auth hosts."
+  },
+  {
+   "t": 4357,
+   "msg": "Test T1: Fetched https://calendly.com/.well-known/openid-configuration: discovery document found. Authorisation endpoint https://calendly.com/oauth/authorize; token endpoint https://calendly.com/oauth/token; PKCE methods S256; no scope list"
+  },
+  {
+   "t": 4357,
+   "msg": "Test T2: Fetched https://login.calendly.com/.well-known/openid-configuration: discovery document found. Authorisation endpoint https://login.calendly.com/oauth2/v1/authorize; token endpoint https://login.calendly.com/oauth2/v1/token; PKCE methods S256; 7 scopes listed"
+  },
+  {
+   "t": 4357,
+   "msg": "Looking for developer documentation on 14 candidate locations."
+  },
+  {
+   "t": 4643,
+   "msg": "Developer pages found: https://developer.calendly.com/docs/getting-started/overview, https://developer.calendly.com/docs"
+  },
+  {
+   "t": 4678,
+   "msg": "Read https://developer.calendly.com/llms.txt (119 doc links)."
+  },
+  {
+   "t": 4680,
+   "msg": "Reading the 6 most relevant doc pages."
+  },
+  {
+   "t": 4779,
+   "msg": "Read https://developer.calendly.com/docs/authentication/scopes.md (HTTP 200)."
+  },
+  {
+   "t": 4779,
+   "msg": "Read https://developer.calendly.com/docs/authentication/creating-an-oauth-app (HTTP 200)."
+  },
+  {
+   "t": 4779,
+   "msg": "Read https://developer.calendly.com/docs/authentication/creating-an-oauth-app.md (HTTP 200)."
+  },
+  {
+   "t": 4779,
+   "msg": "Read https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/get-oauth-authorize.md (HTTP 200)."
+  },
+  {
+   "t": 4779,
+   "msg": "Read https://developer.calendly.com/docs/authentication/scopes (HTTP 200)."
+  },
+  {
+   "t": 4779,
+   "msg": "Read https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/post-oauth-refresh-token.md (HTTP 200)."
+  },
+  {
+   "t": 4784,
+   "msg": "Following 4 more links found on those pages."
+  },
+  {
+   "t": 4839,
+   "msg": "Read https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/post-oauth-introspect.md (HTTP 200)."
+  },
+  {
+   "t": 4839,
+   "msg": "Read https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/post-oauth-revoke.md (HTTP 200)."
+  },
+  {
+   "t": 4840,
+   "msg": "Read https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/post-oauth-refresh-token (HTTP 200)."
+  },
+  {
+   "t": 4840,
+   "msg": "Read https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens (HTTP 200)."
+  },
+  {
+   "t": 5628,
+   "msg": "Test T3: Opened https://developer.calendly.com/login?origin=https://developer.calendly.com/console/apps with no session: redirected to sign-in (https://login.calendly.com/oauth2/default/v1/authorize?client_id=0oa98qo56zEjvSJxD4x7&redi)"
+  },
+  {
+   "t": 5632,
+   "msg": "Extracted 41 OAuth-related statements from 11 sources."
+  },
+  {
+   "t": 5632,
+   "msg": "Writing the guide with a language model (groq, openai/gpt-oss-120b). Only the excerpts above are given to it."
+  },
+  {
+   "t": 10959,
+   "msg": "Context check by a second model pass: 15 claims read against the text around their quotes, 1 downgraded, 2 flagged as partly supported."
+  },
+  {
+   "t": 10960,
+   "msg": "Checked quotes: 15 found on the cited pages, 0 downgraded to uncertain."
+  }
+ ],
+ "summary": "Calendly offers OAuth2 with PKCE. You must create a Calendly OAuth app, configure redirect URIs and scopes, then connect user accounts via the Composio UI. Production use may require review or verification as hinted by marketplace language.",
+ "difficulty": {
+  "level": 3,
+  "label": "moderate",
+  "reason": "Requires creating an OAuth app, handling PKCE, and possibly undergoing provider review."
+ },
+ "time": {
+  "hands_on": "1 to 2 hours",
+  "approval_wait": "unknown",
+  "total": "1 to 2 hours plus any review time",
+  "ev": {
+   "t": "uncertain",
+   "note": "Time figures are the model's estimate from the excerpts, not a provider statement."
+  }
+ },
+ "decide_first": [
+  {
+   "text": "Use a Composio-managed Calendly OAuth app for quick testing.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Calendly does not let end users selectively approve individual scopes during the OAuth connection flow.",
+    "verified": true
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Create a Calendly OAuth app",
+   "detail": "Sign in to the Calendly developer portal, click *Create OAuth app*, set a redirect URI that matches the Composio config (https, no trailing slash), and save the client ID and secret.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S3"
+    ],
+    "q": "Create an OAuth app to access Calendly data on behalf of other Calendly users.",
+    "verified": true,
+    "partial": "Passage covers creating an OAuth app and redirect URI rules but does not explicitly state matching the Composio config."
+   }
+  },
+  {
+   "title": "Choose required scopes",
+   "detail": "Select the minimum read/write scopes needed (e.g., scheduled_events:read, webhooks:write). Remember that write scopes include the corresponding read scope.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "A :write scope implicitly includes the corresponding :read scope within the same domain.",
+    "verified": true
+   }
+  },
+  {
+   "title": "Configure Composio auth settings",
+   "detail": "Enter the client ID, client secret and redirect URI in the Composio Calendly connector. Ensure PKCE S256 is enabled (default).",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S4"
+    ],
+    "q": "Every OAuth app must use Proof Key for Code Exchange (PKCE) with the S256 method.",
+    "verified": true,
+    "partial": "Passage confirms PKCE S256 requirement but does not detail entering client ID/secret/redirect URI in Composio."
+   }
+  },
+  {
+   "title": "Connect a user account",
+   "detail": "In Composio, click *Connect Account*, follow the Calendly consent screen, and verify the account appears as Active.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Click Connect Account, approve access in Calendly, and confirm the account shows as Active.",
+    "verified": true
+   }
+  },
+  {
+   "title": "Refresh tokens as needed",
+   "detail": "Store the refresh token returned by Calendly and use it to obtain new access tokens when they expire.",
+   "who": "agent",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S7"
+    ],
+    "q": "This is used for the refresh_token grant type.",
+    "verified": true
+   }
+  },
+  {
+   "title": "Update scopes later",
+   "detail": "If additional permissions are required, edit the OAuth app’s scopes, then reconnect the user to issue a new token.",
+   "who": "you",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "To change Calendly permissions, update the scopes in your OAuth app/auth config and reconnect the account.",
+    "verified": true
+   }
+  }
+ ],
+ "requirements": [
+  {
+   "text": "A Calendly developer account with permission to create OAuth apps.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S3"
+    ],
+    "q": "Create an OAuth app to access Calendly data on behalf of other Calendly users.",
+    "verified": true
+   }
+  },
+  {
+   "text": "HTTPS redirect URI that exactly matches the one entered in Calendly.",
+   "ev": {
+    "t": "uncertain",
+    "s": [
+     "S1"
+    ],
+    "q": "It must use https, have no trailing slash, and exactly match the oauth_redirect_uri field in your Composio auth config.",
+    "note": "Context check: the quote is on the page, but the passage around it does not support this claim (Passage requires redirect URI to match Composio config, not Calendly.)."
+   }
+  },
+  {
+   "text": "PKCE support (S256) in the OAuth flow.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S4"
+    ],
+    "q": "Every OAuth app must use Proof Key for Code Exchange (PKCE) with the S256 method.",
+    "verified": true
+   }
+  }
+ ],
+ "gotchas": [
+  {
+   "text": "End users cannot pick individual scopes; the app’s configured scopes are applied to all users.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S1"
+    ],
+    "q": "Calendly does not let end users selectively approve individual scopes during the OAuth connection flow.",
+    "verified": true
+   }
+  },
+  {
+   "text": "No scopes are granted until they are explicitly requested and approved in the OAuth app.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S6"
+    ],
+    "q": "For newly created OAuth apps and new Personal Access Tokens, no API access is granted until scopes are explicitly requested and approved.",
+    "verified": true
+   }
+  },
+  {
+   "text": "Write scopes automatically include their read counterparts, so requesting write may be sufficient.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S2"
+    ],
+    "q": "A :write scope implicitly includes the corresponding :read scope within the same domain.",
+    "verified": true
+   }
+  },
+  {
+   "text": "If Calendly requires a marketplace review, the wait time is not disclosed in the documentation.",
+   "ev": {
+    "t": "uncertain",
+    "note": "Keyword signals mention review, but no source confirms the process or duration."
+   }
+  },
+  {
+   "text": "Token expiry and refresh handling must be implemented; the docs only describe the refresh endpoint.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S7"
+    ],
+    "q": "This is used for the refresh_token grant type.",
+    "verified": true
+   }
+  }
+ ],
+ "agent_can": [
+  "Refresh tokens as needed"
+ ],
+ "you_must": [
+  "Create a Calendly OAuth app",
+  "Choose required scopes",
+  "Configure Composio auth settings",
+  "Connect a user account",
+  "Update scopes later"
+ ],
+ "blockers": [
+  {
+   "blocker": "Missing Calendly developer account",
+   "fix": "Sign up for a Calendly developer account and obtain permission to create OAuth apps.",
+   "ev": {
+    "t": "source",
+    "s": [
+     "S3"
+    ],
+    "q": "Create an OAuth app to access Calendly data on behalf of other Calendly users.",
+    "verified": true
+   }
+  },
+  {
+   "blocker": "Potential provider review or verification",
+   "fix": "Submit the app for review if required by Calendly’s marketplace; monitor communications for approval.",
+   "ev": {
+    "t": "uncertain",
+    "note": "Documentation hints at review but does not detail the process."
+   }
+  }
+ ],
+ "checklist": [
+  "Create a Calendly OAuth app",
+  "Choose required scopes",
+  "Configure Composio auth settings",
+  "Connect a user account",
+  "Refresh tokens as needed",
+  "Update scopes later"
+ ],
+ "model": "openai/gpt-oss-120b",
+ "mode": "llm",
+ "verification_context": {
+  "checked": 15,
+  "downgraded": 1,
+  "partial": 2,
+  "model": "openai/gpt-oss-20b"
+ },
+ "verification": {
+  "quotes_verified": 15,
+  "downgraded": 0
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "url": "https://docs.composio.dev/toolkits/calendly.md",
+   "title": "Calendly",
+   "status": 200,
+   "kind": "composio"
+  },
+  {
+   "id": "S2",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "title": "Authorization Scopes",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S3",
+   "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+   "title": "Creating an OAuth app | Calendly | Developer Documentation",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S4",
+   "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app.md",
+   "title": "Creating an OAuth app",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S5",
+   "url": "https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/get-oauth-authorize.md",
+   "title": "Get Authorization Code",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S6",
+   "url": "https://developer.calendly.com/docs/authentication/scopes",
+   "title": "Authorization Scopes | Calendly | Developer Documentation",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S7",
+   "url": "https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/post-oauth-refresh-token.md",
+   "title": "Get Access Token",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S8",
+   "url": "https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/post-oauth-introspect.md",
+   "title": "Introspect Access/Refresh Token",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S9",
+   "url": "https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/post-oauth-revoke.md",
+   "title": "Revoke Access/Refresh Token",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S10",
+   "url": "https://developer.calendly.com/api-docs/calendly-o-auth/o-auth/post-oauth-refresh-token",
+   "title": "Get Access Token | Calendly | Developer Documentation",
+   "status": 200,
+   "kind": "provider"
+  },
+  {
+   "id": "S11",
+   "url": "https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens",
+   "title": "Personal Access Tokens | Calendly | Developer Documentation",
+   "status": 200,
+   "kind": "provider"
+  }
+ ],
+ "duration_ms": 10960
+}
