@@ -78,7 +78,7 @@ async function handler(req, res) {
     }
     if (p === '/verification') return send(res, 200, pages.verificationPage(library(), await generated(), readJSON(path.join(DATA, 'verification.json'))));
     if (p === '/about') return send(res, 200, pages.aboutPage(llm.config()));
-    if (p === '/healthz') return send(res, 200, JSON.stringify({ ok: true, model: !!llm.config() }), 'application/json');
+    if (p === '/healthz') return send(res, 200, JSON.stringify({ ok: true, model: !!llm.config(), durableStore: store.enabled(), storedGuides: store.enabled() ? (await store.list()).length : 0 }), 'application/json');
 
     let m = p.match(/^\/guides\/([a-z0-9-]+)(\.md|\.json)?$/);
     if (m) {
